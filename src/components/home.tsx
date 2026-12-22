@@ -44,7 +44,7 @@ export function Home(){
  /* The scale always reaches the proposed target, so the bar reads as progress toward it. */
  const axisMax=visitTarget>0?visitTarget:Math.max(latest.visits,prev?.visits??0,1); const ratio=prev?Math.min(100,prev.visits/axisMax*100):0;
  return <div className={shared.home+' '+s.home} data-overview-shell>
- <header className={s.heading}><h1>{t('Growth overview','성장 개요')}</h1></header>
+ <header className={s.heading}><h1>{t('Product Overview','제품 개요')}</h1></header>
  <div className={s.top} data-overview-grid>
   <section className={s.card} data-growth-summary><div className={s.head}><h2>{t('Monthly visits','월간 방문')}</h2><div className={s.summaryMeta}><a className={s.summarySource} href={(d as any).crosscheck||d.source} target="_blank" rel="noreferrer" title={t('Traffic and engagement source','트래픽 및 참여도 출처')}>{Boolean((d as any).crosscheck)&&<img src="/brands/similarweb.png" width={12} height={12} alt="" aria-hidden="true"/>}{(d as any).crosscheck?'Similarweb':'Vaneform'}</a><a className={s.period} href={d.source} target="_blank" rel="noreferrer" title={date+' | Vaneform | '+t('External traffic estimate','외부 트래픽 추정치')}>{latest.period.replace('-','.')} {t('Est.','추정')}</a></div></div>
    <div className={s.hero}>{fmt(latest.visits)}</div><p className={s.delta} data-down={latest.mom<0}>{latest.mom>=0?'↑':'↓'} {Math.abs(latest.mom).toFixed(1)}% <span>{t('vs last month','전월 대비')}</span></p>

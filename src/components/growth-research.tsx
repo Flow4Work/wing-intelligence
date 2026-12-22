@@ -31,8 +31,8 @@ export function GrowthResearch({tab}:{tab?:string}){
  const chartCanFilter=key!=='competitors'&&key!=='demand';
  const headings:[string,string,string][]=[['name','Name','이름'],...model.columns];
  return <div className="gr-page" data-growth-research={key}>
-  <header className="gr-title"><h1>{tr('Growth Research','성장 리서치')}</h1></header>
-  <nav className="gr-tabs" aria-label={tr('Growth research sections','성장 분석 메뉴')}>{growthTabs.map(([slug,en,ko])=><Link key={slug} href={'/market-research/'+slug} aria-current={key===slug?'page':undefined}>{tr(en,ko)}</Link>)}</nav>
+  <header className="gr-title"><h1>{tr('Product Research','제품 리서치')}</h1></header>
+  <nav className="gr-tabs" aria-label={tr('Product research sections','제품 분석 메뉴')}>{growthTabs.map(([slug,en,ko])=><Link key={slug} href={'/market-research/'+slug} aria-current={key===slug?'page':undefined}>{tr(en,ko)}</Link>)}</nav>
   {model.metrics.length>0&&<section className="gr-kpis" aria-label={tr('Key metrics','핵심 지표')}>{model.metrics.map(([label,value,note])=><div key={label} className="gr-kpi"><span>{label}</span><strong>{display(value)}</strong><small>{note}</small></div>)}</section>}
   {key!=='search'&&key!=='opportunities'&&
    <section className="gr-panel"><div className="gr-panel-head"><h2>{model.chart.title}</h2><span>{model.chart.unit||tr('Records','건수')}</span></div>

@@ -18,7 +18,7 @@ const researchTitles:Record<string,[string,string]>=Object.fromEntries(growthTab
 export function WorkspaceSkeleton({section='',part='',lang='en'}:{section?:string;part?:string;lang?:Lang}){
  const home=!section,kol=section==='kol-scouting'||section==='creator-scout',research=section==='market-research',settings=section==='settings',strategy=section==='plan';
  const rt=researchTitles[part||'search'];
- const title=home?t(lang,'Growth overview','성장 개요'):kol?(section==='creator-scout'?'Creator Scout':'Korea KOL'):strategy?t(lang,'Plan','계획'):research?(rt?t(lang,...rt):t(lang,'Growth Research','시장 조사')):settings?t(lang,'Settings'):t(lang,'Loading');
+ const title=home?t(lang,'Product Overview','제품 개요'):kol?(section==='creator-scout'?'Creator Scout':'Korea KOL'):strategy?t(lang,'Plan','계획'):research?(rt?t(lang,...rt):t(lang,'Product Research','제품 리서치')):settings?t(lang,'Settings'):t(lang,'Loading');
  return <div className={'ws-sk ws-sk-'+(home?'home':kol?'kol':strategy?'strategy':research?'research':settings?'settings':'other')} role="status" aria-live="polite" aria-busy="true" aria-label={lang==='ko'?'화면을 불러오는 중':'Loading workspace'}>
  <div className="ws-sk-heading"><h1>{title}</h1><span className="ws-sk-caption"><i/>{lang==='ko'?'불러오는 중':'Loading'}</span></div>
  <div aria-hidden="true">
