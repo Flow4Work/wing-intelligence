@@ -1,0 +1,25 @@
+
+.rx-agency-page .rx-agency-note{display:none}
+.rx-agency-page .rx-agency-pagination{display:flex;justify-content:space-between;align-items:center;padding:12px 4px 0;color:var(--secondary);font-size:12px;font-variant-numeric:tabular-nums}
+.rx-agency-page .rx-agency-pagination>div{display:flex;align-items:center;gap:12px}
+.rx-agency-page .rx-agency-pagination button{min-width:32px;font-size:17px;line-height:1}
+.rx-agency-page .rx-agency-pagination button:disabled{opacity:.35;cursor:default}
+@media(max-width:700px){.page-content:has(>.rx-agency-page){padding-inline:12px!important}}
+
+.rx-agency-page .rx-save{display:inline-flex;align-items:center;justify-content:center}.rx-agency-page .rx-library-controls{flex-wrap:wrap;gap:8px}
+
+.rx-agency-page .rx-agency-directory{min-width:0;width:100%}
+.rx-agency-page .rx-agency-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.rx-agency-page .rx-agency-card{display:flex;flex-direction:column;gap:9px;min-width:0;border:1px solid var(--border);background:var(--panel);border-radius:8px;padding:14px}
+.rx-agency-page .rx-agency-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
+.rx-agency-page .rx-agency-card-head .rx-product-name{text-align:left;font-size:14px;line-height:1.35;min-width:0;white-space:normal;overflow-wrap:anywhere}
+.rx-agency-page .rx-agency-card-head .rx-save{flex:none}
+.rx-agency-page .rx-agency-card-head .rx-save[aria-pressed=true]{color:var(--accent)}
+.rx-agency-page .rx-agency-specialty{display:inline-block;background:var(--raised);color:var(--secondary);border:1px solid var(--line);border-radius:5px;padding:3px 7px;font-size:11px;line-height:1.4}
+.rx-agency-page .rx-agency-services{font-size:12px;line-height:1.5;color:var(--ink);margin:0 0 3px;overflow-wrap:anywhere}
+.rx-agency-page .rx-agency-card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:9px;margin-top:auto;font-size:12px;color:var(--secondary)}
+.rx-agency-page .rx-agency-card-foot>span{min-width:0;overflow-wrap:anywhere}
+.rx-agency-page .rx-agency-card-foot>a{flex:none}
+.rx-agency-page .rx-agency-pagination{padding-top:14px}
+
+.rx-agency-page .rx-agency-pagination>div:has(button:disabled):not(:has(button:enabled)){display:none}

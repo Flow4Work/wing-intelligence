@@ -1,0 +1,417 @@
+.home{height:auto!important;min-height:0!important;display:flex;flex-direction:column;gap:14px;max-width:1440px;margin-inline:auto}
+.heading h1{font-size:24px;font-weight:650;letter-spacing:-.045em;line-height:1.25;margin:0}
+.top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.card,.pattern{min-width:0;border:1px solid var(--db-border);border-radius:13px;background:var(--db-card);padding:15px;display:flex;flex-direction:column;gap:5px;min-height:0}
+.head{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:24px}
+.head h2,.pattern h2{font-size:14px;line-height:1.35;font-weight:600;margin:0;letter-spacing:-.015em}
+.outline{border:1px solid var(--db-border);border-radius:7px;background:var(--db-card);color:var(--db-text);padding:4px 8px;font:inherit;font-size:11px;cursor:pointer;white-space:nowrap}
+.outline:hover{background:var(--db-track)}.muted,.scale{font-size:11px;color:var(--db-muted);margin:0}
+.muted a{color:inherit;text-decoration:none}.muted a:hover{text-decoration:underline}
+.hero{font-size:48px;line-height:1.04;letter-spacing:-.065em;font-weight:600;margin-top:5px}
+.delta{font-size:11px;color:var(--db-blue);margin:0}.delta[data-down=true]{color:#ed222e}.delta span{color:var(--db-muted)}
+.progress{height:7px;position:relative;background:var(--db-track);border-radius:6px;margin-top:10px}
+.progress i{height:100%;display:block;background:#287aff;border-radius:6px}.progress b{position:absolute;height:15px;width:2px;background:var(--db-text);top:-4px}
+.scale{display:flex;justify-content:space-between;gap:5px;font-size:10px;margin:3px 0 0}
+.metrics{margin-top:5px;border-top:1px solid var(--db-border)}.metrics>div{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid var(--db-border);font-size:11px;gap:6px}.metrics>div:last-child{border-bottom:0;padding-bottom:0}.metrics span{color:var(--db-muted)}.metrics strong{font-size:12px;font-weight:600}
+.gap{font-size:31px;font-weight:600;letter-spacing:-.06em;line-height:1.1;margin:5px 0 7px}.gap span{font-size:.8em;font-weight:400}
+.waterfall{display:grid;gap:5px}.waterRow>div:first-child{display:flex;align-items:center;justify-content:space-between;font-size:11px;gap:5px;margin-bottom:3px}.waterRow b{font-weight:500;white-space:nowrap}
+.waterTrack{height:10px;position:relative}.waterTrack i{position:absolute;height:100%;border-radius:4px}.totalBar{inset-inline:0;background:var(--db-track)}.subtract{color:#ed222e}.subtractBar{background:linear-gradient(90deg,#ff8c90,#ed1c24)}.actualBar{left:0;width:5%;background:#287aff}.blue{color:var(--db-blue)}
+.pattern{background:#171717;color:#fafafa;border-color:#171717;padding:17px;gap:15px;min-height:0}
+.patternHead{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#aaa;gap:6px}.patternHead>div{display:flex;align-items:center;gap:7px}.patternHead button{background:none;border:0;color:#bbb;display:grid;place-items:center;cursor:pointer;padding:2px}.patternHead button:hover{color:white}.patternValue{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.patternValue strong{font-size:40px;line-height:1.05;font-weight:600;letter-spacing:-.06em}.patternValue span{font-size:11px;color:#aaa}.pattern h2{font-size:16px;font-weight:600}.patternAction{background:#303030;border-radius:7px;padding:6px 9px;display:inline-flex;align-items:center;gap:5px;color:#fff;text-decoration:none;font-size:11px;align-self:flex-start}.patternAction:hover{background:#414141}
+.bottom{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-height:0;align-items:stretch}.bottom> *{min-width:0;min-height:0}.bottom :global([data-growth-opportunities]){min-height:0}.bottom>div:last-child{grid-template-rows:minmax(0,1fr) minmax(0,1fr)!important;gap:10px;align-content:stretch}.bottom>div:last-child> *{min-height:0}
+.dialog{position:fixed;inset:0;margin:auto;width:min(850px,calc(100vw - 30px));max-height:90dvh;overflow:auto;background:var(--db-card);color:var(--db-text);border:1px solid var(--db-border);border-radius:13px;padding:16px}.dialog::backdrop{background:#0007}.dialogHead{display:flex;align-items:center;justify-content:space-between;padding-bottom:10px}.dialogHead button{display:grid;place-items:center;background:transparent;border:0;color:inherit;cursor:pointer}.dialog :global([data-growth-performance]){min-height:430px}
+@media(min-width:1101px){.home{height:calc(100dvh - 30px)!important;gap:12px}.top{flex:none}.bottom{flex:1;overflow:visible}.bottom>div:last-child> *{overflow:auto}.bottom :global([data-growth-opportunities]){overflow:hidden}}
+@media(min-width:1101px) and (max-height:850px){.home{gap:9px}.top{gap:12px}.card{padding:11px 13px;gap:3px}.hero{font-size:42px}.gap{font-size:27px;margin:2px 0 3px}.waterfall{gap:3px}.waterTrack{height:8px}.metrics>div{padding:5px 0}.pattern{gap:11px;padding:14px}.patternValue strong{font-size:35px}.bottom{gap:10px}}
+@media(max-width:1100px){.top{gap:10px}.card,.pattern{padding:12px}.hero{font-size:40px}.gap{font-size:27px}.patternValue strong{font-size:34px}.bottom{grid-template-columns:1fr}.bottom>div:last-child{grid-template-rows:auto!important}}
+@media(max-width:720px){.top{grid-template-columns:1fr}.home{gap:12px}.pattern{gap:14px}.bottom{grid-template-columns:1fr}.dialog{padding:10px}}
+
+/* Keep all four roadmap phases visible, with a scrollable agent-flow viewport. */
+@media(min-width:1101px){
+ .bottom>div:last-child{grid-template-rows:minmax(218px,45%) minmax(0,1fr)!important}
+ .bottom :global([data-home-roadmap]){overflow:hidden;padding:11px 15px;gap:4px}
+ .bottom :global([data-home-roadmap]) :global([data-phase]){padding-block:4px;min-height:0;flex:1 1 0}
+ .bottom :global([data-home-roadmap]) :global([data-phase-summary]){font-size:10.5px;line-height:1.2}
+ .bottom :global([data-home-roadmap]) :global([data-phase]) h3{font-size:12px;line-height:1.2}
+ .bottom>div:last-child> :last-child{height:100%;scrollbar-width:thin;scrollbar-color:var(--db-border) transparent;overscroll-behavior:contain}
+}
+@media(min-width:1101px) and (max-height:850px){.bottom>div:last-child{grid-template-rows:minmax(194px,46%) minmax(0,1fr)!important}.bottom :global([data-home-roadmap]){padding:9px 13px}.bottom :global([data-home-roadmap]) :global([data-phase]){padding-block:3px}}
+@media(min-width:1101px) and (max-height:850px){.bottom>div:last-child{grid-template-rows:minmax(218px,52%) minmax(0,1fr)!important}.bottom :global([data-home-roadmap]) :global([data-phase]){padding-block:3px}.bottom :global([data-home-roadmap]) :global([class*=phaseCopy]){gap:2px}}
+@media(min-width:1101px){.bottom :global([data-home-roadmap]){overflow:auto;scrollbar-width:thin}.bottom>div:last-child{grid-template-rows:minmax(240px,53%) minmax(0,1fr)!important}}
+
+/* Roadmap and opportunities share the second row; agent flow is the next section. */
+.home{height:auto!important;min-height:0!important}
+.bottom{flex:none!important;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto;align-items:stretch;gap:14px;overflow:visible!important}
+.bottom>div:last-child{display:contents!important}
+.bottom :global([data-home-roadmap]){overflow:visible!important;min-height:320px}
+.bottom :global([data-growth-opportunities]){min-height:320px;overflow:visible!important}
+.bottom :global([data-home-agent-status]){grid-column:1/-1;height:auto!important;min-height:0;overflow:visible!important}
+@media(max-width:1100px){.bottom{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}.bottom :global([data-home-agent-status]){grid-column:auto}}
+
+/* Compact the two analysis cards together; no fixed height or clipped flow. */
+@media(min-width:1101px){
+ .bottom{gap:12px}
+ .bottom :global([data-home-roadmap]),.bottom :global([data-growth-opportunities]){min-height:0}
+ .bottom :global([data-growth-opportunities]){padding-block:11px!important;gap:5px!important}
+ .bottom :global([data-growth-opportunities]) :global([class*=kpis])>button{padding:6px 9px;gap:3px}
+ .bottom :global([data-growth-opportunities]) :global([class*=kpis])>button strong{font-size:24px}
+ .bottom :global([data-growth-opportunities]) :global([class*=tabs]){margin:1px 0 2px}
+ .bottom :global([data-growth-opportunities]) :global([class*=tabs]) button{padding-block:4px}
+ .bottom :global([data-growth-opportunities]) :global([class*=mainVisual]),.bottom :global([data-growth-opportunities]) :global([class*=focusColumn]){gap:6px}
+ .bottom :global([data-growth-opportunities]) :global([class*=rankChart]){gap:3px;align-content:start}
+ .bottom :global([data-growth-opportunities]) :global([class*=rankChart]) button{min-height:22px;padding-block:2px}
+ .bottom :global([data-growth-opportunities]) :global([class*=focusAction]){min-height:0;padding:10px;gap:8px}
+ .bottom :global([data-growth-opportunities]) :global([class*=focusAction])>strong{font-size:15px}
+}
+
+@media(min-width:1101px){
+ .bottom :global([data-growth-opportunities]) :global([class*=kpis])>button{padding-block:5px;gap:2px}
+ .bottom :global([data-growth-opportunities]) :global([class*=focusAction]){padding:8px;gap:6px}
+ .bottom :global([data-growth-opportunities]) :global([class*=focusAction])>strong{font-size:14px;line-height:1.2}
+ .bottom :global([data-growth-opportunities]) :global([class*=focusAction])>small{font-size:11px;line-height:1.35}
+ .bottom :global([data-growth-opportunities]) :global([class*=focusBottom]){padding-top:5px}
+ .bottom :global([data-growth-opportunities]) :global([class*=focusColumn]){gap:5px}
+ .bottom :global([data-growth-opportunities]) :global([class*=rankChart]) button{min-height:21px}
+}
+
+.period{font-size:11px;color:var(--db-muted);text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}.period:hover{text-decoration:underline;color:var(--db-text)}
+
+/* Balanced overview cards: compact content, aligned card edges, real source links. */
+.metricLabel{display:inline-flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.metricSource{font-size:10px;color:var(--db-muted);text-decoration:none}
+.metricSource:hover{color:var(--db-text);text-decoration:underline}
+.visitScale{position:relative;display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--db-muted);line-height:14px;margin:3px 0 0;min-height:14px}
+.top>section[data-acquisition-waterfall] .waterfall{gap:4px}
+.top>section[data-acquisition-waterfall] .waterRow>div:first-child{line-height:14px;margin-bottom:2px}
+.top>section[data-acquisition-waterfall] .waterTrack{height:7px}
+.top>section[data-acquisition-waterfall] .gap{margin:3px 0 4px}
+@media(min-width:721px){
+ .top{align-items:stretch}
+ .top>.card,.top>.pattern{padding:13px 15px;gap:5px}
+ .top>section[data-growth-summary] .hero{margin-top:5px}
+ .top>section[data-growth-summary] .metrics{margin-top:auto}
+ .top>section[data-growth-summary] .metrics>div{padding:8px 0}
+ .top>section[data-growth-summary] .metrics>div:last-child{padding-bottom:0}
+ .top>section[data-acquisition-waterfall]>.scale{margin-top:auto}
+ .top>.pattern .patternValue{margin-top:8px}
+ .top>.pattern .patternAction{margin-top:auto}
+}
+@media(min-width:721px) and (max-height:850px){
+ .top>.card,.top>.pattern{padding:11px 13px;gap:4px}
+ .top>section[data-growth-summary] .metrics>div{padding:6px 0}
+ .top>section[data-growth-summary] .metrics>div:last-child{padding-bottom:0}
+}
+
+/* Channel share: true proportions, original red gradient, compact seven-row list. */
+.channelHero{display:flex;align-items:baseline;gap:8px;margin:1px 0 5px}
+.channelHero strong{font-size:31px;line-height:1.1;letter-spacing:-.06em;font-weight:600}
+.channelHero span{font-size:11px;color:var(--db-muted)}
+.channelList{display:grid;gap:5px}
+.channelRow{display:grid;grid-template-columns:88px minmax(0,1fr) 43px;align-items:center;gap:8px;font-size:11px;line-height:15px}
+.channelRow>span{white-space:nowrap}
+.channelRow>strong{text-align:right;font-size:11px;font-weight:500;font-variant-numeric:tabular-nums}
+.channelTrack{height:8px;background:var(--db-track);border-radius:4px;overflow:hidden}
+.channelTrack i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#ff8c90,#ed1c24)}
+.channelTotal{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--db-border);padding-top:6px;margin-top:3px;font-size:11px;color:var(--db-muted)}
+.channelTotal strong{color:var(--db-text);font-weight:600;font-variant-numeric:tabular-nums}
+@media(min-width:721px) and (max-height:850px){.channelHero strong{font-size:27px}.channelHero{margin:0 0 2px}.channelList{gap:3px}.channelRow{line-height:14px}.channelTrack{height:7px}.channelTotal{padding-top:4px;margin-top:2px}}
+
+/* Growth summary: one shared right edge, baseline-aligned values and header source. */
+.summaryMeta{display:flex;align-items:baseline;justify-content:flex-end;gap:7px;white-space:nowrap;min-width:0}
+.summarySource{font-size:10px;line-height:14px;color:var(--db-muted);text-decoration:none;border-left:1px solid var(--db-border);padding-left:7px}
+.summarySource:hover{color:var(--db-text);text-decoration:underline}
+.top>section[data-growth-summary] .head{align-items:center;gap:8px}
+.top>section[data-growth-summary] .metrics{display:grid;grid-template-columns:minmax(0,1fr) max-content;margin-top:auto}
+.top>section[data-growth-summary] .metrics>div{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:baseline;column-gap:12px;padding:7px 0;min-height:32px;line-height:16px}
+.top>section[data-growth-summary] .metrics>div:last-child{padding:7px 0;min-height:32px}
+.top>section[data-growth-summary] .metrics>div>span{font-size:11px;line-height:16px;min-width:0}
+.top>section[data-growth-summary] .metrics>div>strong{font-size:12px;font-weight:600;line-height:16px;letter-spacing:0;font-variant-numeric:tabular-nums;text-align:left;justify-self:stretch;white-space:nowrap;margin:0;padding:0}
+@media(max-width:720px){.top>section[data-growth-summary] .metrics{margin-top:8px}}
+@media(max-width:360px){.summaryMeta{gap:4px}.summarySource{padding-left:4px;font-size:9px}}
+
+/* Unified source/date typography; compact official source mark. */
+.summaryMeta{align-items:center;gap:8px}
+.summaryMeta .summarySource,.summaryMeta .period{display:inline-flex;align-items:center;font-size:10px;font-weight:400;line-height:14px;letter-spacing:0;color:var(--db-muted);text-decoration:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.summaryMeta .summarySource{gap:4px;border:0;padding:0}
+.summaryMeta .summarySource img{width:12px;height:12px;object-fit:contain;flex:none;display:block}
+.summaryMeta .period{border-left:1px solid var(--db-border);padding-left:8px}
+.summaryMeta .summarySource:hover,.summaryMeta .period:hover{color:var(--db-text);text-decoration:underline}
+@media(max-width:360px){.summaryMeta{gap:5px}.summaryMeta .period{padding-left:5px}.summaryMeta .summarySource,.summaryMeta .period{font-size:9px}}
+
+/* Match acquisition summary metadata and align channel values by their first digit. */
+.top>section[data-acquisition-mix] .head{align-items:center;gap:8px}
+.channelRow{grid-template-columns:88px minmax(0,1fr) max-content}
+.channelList{grid-template-columns:88px minmax(0,1fr) max-content}
+.channelList>.channelRow{grid-column:1/-1;grid-template-columns:subgrid}
+.channelRow>strong{text-align:left;line-height:inherit;white-space:nowrap}
+.channelTotal{display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:baseline;gap:8px}
+.channelTotal strong{text-align:left;font-size:11px;line-height:15px}
+
+.channelList>.channelTotal{grid-column:1/-1;grid-template-columns:subgrid}.channelTotal>span{grid-column:1/3}.channelTotal>strong{grid-column:3}
+
+/* Overview: native review index + roadmap, no additional flow row. */
+.bottom{grid-template-rows:clamp(330px,43dvh,390px);align-items:stretch}
+
+.bottom :global([data-home-roadmap]){height:100%;min-height:0!important;overflow:visible!important}
+@media(max-width:1100px){.bottom{grid-template-rows:auto auto}.bottom :global([data-home-roadmap]){height:auto;min-height:320px!important}}
+
+.roadmapSlot{display:flex;min-width:0;min-height:0}.roadmapSlot > *{flex:1;min-width:0}
+/* Keep each panel at its own original size; never fill the vacant flow area. */
+.bottom{grid-template-rows:auto;align-items:start}
+
+.roadmapSlot{display:block;align-self:start}
+.bottom .roadmapSlot :global([data-home-roadmap]){height:auto!important;min-height:0!important}
+@media(max-width:1100px){.bottom{grid-template-rows:auto auto}.bottom .roadmapSlot :global([data-home-roadmap]){height:auto!important;min-height:0!important}}
+
+/* Preserve review size; the benchmark owns its original fixed height. */
+.bottom{grid-template-rows:auto;align-items:start}
+
+.roadmapSlot{justify-content:flex-start;align-items:flex-start}
+@media(max-width:1100px){}
+/* Review reference crop: retain its own footprint and leave unused canvas empty. */
+
+
+
+/* Overview: shared scale and spacing, preserving the three original card footprints. */
+.top>.card,.top>.pattern.kpiGoal{--overview-number:42px;--overview-header:24px;--overview-pad:15px;padding:13px var(--overview-pad);gap:5px;min-height:280px;box-sizing:border-box}
+.top>.pattern.kpiGoal{background:#171717;border:1px solid #292929;color:#fafafa;align-self:stretch;min-width:0}
+.top .head,.top .patternHead{min-height:var(--overview-header);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.top .head h2,.top .kpiGoal .patternHead h2{font-size:14px;font-weight:600;letter-spacing:-.015em;line-height:1.35;margin:0}
+.top .hero,.top .channelHero strong,.top .kpiValue{font-size:var(--overview-number);font-weight:600;line-height:1.05;letter-spacing:-.06em;font-variant-numeric:tabular-nums;margin:0}
+.top>section[data-growth-summary] .hero,.top .channelHero,.top .kpiValue{margin-top:4px;margin-bottom:0}
+.top .channelHero{gap:8px}
+.top .delta,.top .channelHero span,.top .kpiPeriod{font-size:11px;line-height:16px;min-height:16px;margin:0}
+.top .channelList{gap:3px}
+.top .channelRow{font-size:11px;line-height:15px}
+.top .channelTrack{height:7px}
+.top .channelTotal{margin-top:2px;padding-top:5px}
+.kpiGoal .patternHead{font-size:11px;color:#aaa}
+.kpiGoal .patternHead h2{color:#fafafa;min-width:0}
+.kpiGoal .patternHead>div{flex:none;white-space:nowrap}
+.kpiPeriod{color:#a3a3a3}
+.kpiPeriod a{color:inherit;text-decoration:none}
+.kpiPeriod a:hover{text-decoration:underline}
+.top .progress,.top .kpiProgress{height:7px;flex:none;position:relative;border-radius:6px;margin-top:9px}
+.kpiProgress{background:#2b2b2b}
+.kpiProgress i{display:block;height:100%;border-radius:6px;background:#287aff}
+.kpiProgress b{position:absolute;top:-4px;left:90%;width:2px;height:15px;background:#fafafa}
+.top .visitScale,.top .kpiScale{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:10px;line-height:14px;min-height:14px;white-space:nowrap;margin:3px 0 0}
+.kpiScale{color:#a3a3a3}
+.kpiScale>span:last-child{color:#fafafa;font-weight:500}
+.kpiRows{margin-top:auto;display:grid;grid-template-columns:minmax(0,1fr) max-content;column-gap:10px}
+.kpiRows>div{display:grid;grid-column:1/-1;grid-template-columns:subgrid;align-items:baseline;border-top:1px solid #303030;padding:7px 0;min-height:32px;font-size:11px;line-height:16px}
+.kpiRows span{color:#a3a3a3;min-width:0}
+.kpiRows strong{color:#fafafa;text-align:right;font-size:12px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(min-width:721px) and (max-height:850px){
+ .top>.card,.top>.pattern.kpiGoal{--overview-number:36px;--overview-pad:13px;min-height:244px;padding-block:11px;gap:4px}
+ .top .channelList{gap:2px}.top .channelRow{line-height:13px}.top .channelTotal{padding-top:4px;margin-top:1px}
+ .top .progress,.top .kpiProgress{margin-top:7px}
+}
+@media(max-width:720px){
+ .top>.card,.top>.pattern.kpiGoal{--overview-number:38px;--overview-pad:12px;min-height:244px;padding-block:12px}
+ .top>section[data-acquisition-mix]{min-height:265px}
+ .top>section[data-growth-summary] .metrics{margin-top:auto}
+}
+/* Overview review: same horizontal edges as Monthly visits; use the free vertical canvas. */
+.bottom>div[data-home-review-list]{display:block!important;min-width:0;min-height:0;width:100%;height:clamp(520px,calc(100dvh - 365px),680px)!important;justify-self:start;align-self:start;overflow:visible}
+@media(min-width:1101px){
+ .home{--overview-top-gap:16px;--overview-bottom-gap:12px}
+ .top{gap:var(--overview-top-gap)}
+ .bottom{column-gap:var(--overview-bottom-gap)}
+ .bottom>div[data-home-review-list]{width:calc((200% + var(--overview-bottom-gap) - 2 * var(--overview-top-gap)) / 3)}
+}
+@media(min-width:1101px) and (max-height:850px){.home{--overview-top-gap:12px}.bottom>div[data-home-review-list]{height:clamp(440px,calc(100dvh - 320px),560px)!important}}
+@media(max-width:1100px){.bottom>div[data-home-review-list]{height:560px!important}}
+@media(max-width:720px){.bottom>div[data-home-review-list]{height:520px!important}}
+
+/* Overview: reviews and competitors share the upper grid's first two columns. */
+.bottom{align-items:stretch}
+.bottom>.roadmapSlot{display:flex;align-self:stretch;align-items:stretch;min-width:0;min-height:0;height:100%}
+@media(min-width:1101px){
+ .bottom{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:clamp(520px,calc(100dvh - 365px),680px);column-gap:var(--overview-top-gap)}
+ .bottom>div[data-home-review-list]{width:100%;height:100%!important;align-self:stretch;grid-column:1}
+ .bottom>.roadmapSlot{grid-column:2;grid-row:1}
+}
+@media(min-width:1101px) and (max-height:850px){.bottom{grid-template-rows:clamp(440px,calc(100dvh - 320px),560px)}}
+@media(max-width:1100px){
+ .bottom{grid-template-rows:auto auto}
+ .bottom>.roadmapSlot{height:560px}
+}
+@media(max-width:720px){.bottom>.roadmapSlot{height:520px}}
+
+/* Acquisition footer: shared baseline and evenly spaced channels. */
+.top>section[data-acquisition-mix] .channelList{flex:1 0 auto;grid-auto-rows:minmax(15px,1fr);align-content:stretch;gap:3px 8px}
+.top>section[data-acquisition-mix] .channelTotal,.top>section[data-growth-summary] .metrics>div:last-child,.top .kpiRows>div{box-sizing:border-box;min-height:32px;padding:7px 0;line-height:16px;align-items:baseline}
+.top>section[data-acquisition-mix] .channelTotal{margin-top:auto;flex:none;grid-template-columns:minmax(0,1fr) max-content}
+.top>section[data-acquisition-mix] .channelTotal>span{grid-column:1;line-height:16px}
+.top>section[data-acquisition-mix] .channelTotal>strong{grid-column:2;font-size:12px;line-height:16px;text-align:right}
+@media(min-width:721px) and (max-height:850px){.top>section[data-acquisition-mix] .channelList{grid-auto-rows:minmax(13px,1fr);gap:2px 8px}}
+
+.top>section[data-growth-summary] .metrics>div:has(+div:last-child){border-bottom:0}
+.top>section[data-growth-summary] .metrics>div:last-child{border-top:1px solid var(--db-border)}
+
+/* Growth goal: measured curve and explicitly proposed continuation. */
+.goalChart{flex:1 1 auto;min-height:0;display:flex;align-items:center;width:100%;margin-top:1px}
+.goalChart svg{display:block;width:100%;height:auto;max-height:132px;overflow:visible;font-family:inherit;font-variant-numeric:tabular-nums}
+.goalGrid{stroke:#343434;stroke-width:1;stroke-dasharray:2 4}
+.goalTargetLine{stroke:#777;stroke-width:1;stroke-dasharray:3 4}
+.goalTargetText{fill:#e5e5e5;font-size:10.5px;font-weight:550}
+.goalAxis{fill:#a3a3a3;font-size:10px}
+.goalActual{fill:none;stroke:#5b98ff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.goalForecast{fill:none;stroke:#a0a0a0;stroke-width:1.5;stroke-dasharray:4 4;stroke-linecap:round}
+.goalCurrentGuide{stroke:#474747;stroke-width:1;stroke-dasharray:2 3}
+.goalCurrentDot{fill:#5b98ff;stroke:#171717;stroke-width:1.4}
+.goalHistoryDot{fill:#5b98ff}
+.goalTargetDot{fill:#171717;stroke:#c3c3c3;stroke-width:1.5}
+.top .kpiGoal .kpiRows{margin-top:auto}
+@media(min-width:721px) and (max-height:850px){.goalChart svg{max-height:110px}}
+
+/* Final growth target card: source on the KPI row, full-width plot, no footer. */
+.top .kpiGoal .kpiHeadline{display:flex;justify-content:space-between;align-items:baseline;gap:8px;min-width:0;margin-top:4px}
+.top .kpiGoal .kpiHeadline .kpiValue{margin:0;flex:none}
+.top .kpiGoal .kpiHeadline .kpiPeriod{text-align:right;min-width:0;line-height:14px;font-size:10px;white-space:normal}
+.top .kpiGoal .goalChart{position:relative;flex:1 1 0;min-height:140px;width:88%;max-width:510px;align-self:center;margin:4px auto 0;align-items:stretch}
+.top .kpiGoal .goalChart svg{position:absolute;inset:0;width:100%;height:100%;max-height:none;overflow:visible}
+.goalPercent{fill:#79aaff}
+@media(min-width:721px) and (max-height:850px){.top .kpiGoal .goalChart{min-height:125px;margin-top:5px}}
+
+/* January goal: quiet source, round scale, positive target only. */
+.top .kpiGoal .kpiTitleGroup{display:flex;align-items:baseline;gap:7px;min-width:0}
+.top .kpiGoal .kpiTitleGroup h2{min-width:0}
+.top .kpiGoal .kpiSourceTiny{font-size:10px;line-height:12px;color:#858585;font-weight:400;text-decoration:none;white-space:nowrap;flex:none}
+.top .kpiGoal .kpiSourceTiny:hover{color:#c4c4c4;text-decoration:underline}
+.goalPercent{fill:#4ade80}
+
+/* Growth targets 2/3 — comparative rings and channel slope graph. */
+.bounceCompare{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;justify-items:center;gap:8px;flex:1;min-height:0;width:100%;padding:1px 0 9px}
+.compareRing{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0;width:100%}
+.compareCaption{color:#a3a3a3;font-size:11px;line-height:15px;text-decoration:none;white-space:nowrap}
+a.compareCaption:hover{color:#ddd;text-decoration:underline}
+.compareRing svg{display:block;width:min(100%,148px);height:auto;aspect-ratio:1;overflow:visible;font-family:inherit}
+.ringNumber{fill:#fafafa;font-size:25px;font-weight:600;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.compareChange{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding-top:20px;white-space:nowrap}
+.compareChange>span{font-size:25px;line-height:1;color:#777}
+.compareChange>strong{font-size:11px;color:#d4d4d4;font-weight:550;font-variant-numeric:tabular-nums}
+@media(min-width:721px) and (max-height:850px){.compareRing svg{width:min(100%,132px)}.compareRing{gap:7px}}
+@media(max-width:420px){.bounceCompare{gap:6px}.compareRing svg{width:min(100%,132px)}.compareCaption{font-size:10px}.compareChange>strong{font-size:10px}}
+
+/* Slide 3: a measured channel mix, without a speculative deadline or KPI. */
+.top>.pattern.kpiGoal:has([data-referral-ai-mix]){background:#fff;color:#171923;border-color:#e1e5ed}
+.kpiGoal:has([data-referral-ai-mix]) .patternHead,.kpiGoal:has([data-referral-ai-mix]) .patternHead button{color:#697386}
+.kpiGoal:has([data-referral-ai-mix]) .patternHead h2{color:#171923}
+.kpiGoal:has([data-referral-ai-mix]) .patternHead button:hover{color:#5454f5}
+.referralMix{display:flex;flex:1;flex-direction:column;justify-content:center;gap:clamp(15px,2.2vh,25px);min-height:0;width:100%;padding:4px 0 8px;font-variant-numeric:tabular-nums}
+.referralHero{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.referralHero>div{display:flex;flex-direction:column;gap:5px}
+.referralKicker,.referralSource{font-size:11px;line-height:15px;color:#647084;font-weight:450}
+.referralSource{text-decoration:none;white-space:nowrap}
+.referralSource:hover{text-decoration:underline;color:#5454f5}
+.referralHero strong{font-size:clamp(32px,3.5vw,44px);line-height:1;letter-spacing:-.055em;font-weight:600;color:#171923}
+.referralVisual{display:flex;flex-direction:column;gap:15px}
+.referralStack{display:flex;gap:4px;height:15px;width:100%;border-radius:5px;overflow:hidden}
+.referralStack>i{min-width:0;display:block;background:#f59a49}
+.referralStack>i:last-child{background:#4778f5}
+.referralMetrics{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.referralMetrics>div{display:flex;flex-direction:column;gap:7px;min-width:0}
+.referralMetrics>div:last-child{align-items:flex-end}
+.referralMetrics span{display:flex;align-items:center;gap:6px;color:#647084;font-size:12px;line-height:16px;white-space:nowrap}
+.referralMetrics i{display:block;width:8px;height:8px;border-radius:50%;background:#f59a49;flex:none}
+.referralMetrics>div:last-child i{background:#4778f5}
+.referralMetrics strong{font-size:clamp(22px,2.2vw,30px);font-weight:600;line-height:1.1;letter-spacing:-.035em;color:#171923}
+@media(max-width:420px){.referralMix{gap:15px}.referralMetrics{gap:8px}.referralMetrics span{font-size:11px}}
+
+/* KPI comparison: preserve slide backgrounds and use semantic goal colors. */
+.bounceCompare .compareChange>strong{color:#4ade80}
+.referralMix{justify-content:center;gap:clamp(13px,2vh,20px);padding:4px 0 8px}
+.referralHero{align-items:flex-end}
+.referralHero>div{gap:6px}
+.referralHero .referralGoal{align-items:flex-end;text-align:right}
+.referralGoal>span{font-size:11px;line-height:15px;color:#647084}
+.referralGoal>strong{font-size:clamp(24px,2.5vw,32px);color:#16a34a;letter-spacing:-.045em}
+.referralProgress{display:flex;flex-direction:column;gap:6px}
+.referralGoalTrack{position:relative;width:100%;height:8px;border-radius:8px;background:#edf0f4}
+.referralGoalTrack>i{display:block;height:100%;border-radius:8px;background:#dc2626}
+.referralGoalTrack>b{position:absolute;right:0;top:50%;width:12px;height:12px;border:2px solid #16a34a;border-radius:50%;transform:translateY(-50%);background:#fff;box-sizing:border-box}
+.referralGoalDelta{text-align:right;color:#16a34a;font-size:11px;font-weight:600;line-height:15px}
+.referralMetrics{border-top:1px solid #e9edf2;padding-top:11px;gap:12px}
+.referralMetrics>div{gap:4px}
+.referralMetrics strong{font-size:clamp(19px,2vw,25px)}
+/* Overview top: coherent hierarchy, equal footprint and readable numbers. */
+.top>.card,.top>.pattern.kpiGoal{--overview-pad:18px;gap:6px}
+.top .head,.top .patternHead{min-height:24px;gap:10px}
+.top .head h2,.top .kpiGoal .patternHead h2{font-size:14px;font-weight:650;letter-spacing:-.02em}
+.top .summaryMeta{gap:7px}
+.top .summaryMeta .summarySource,.top .summaryMeta .period{font-size:11px;line-height:15px}
+.top .summaryMeta .period{padding-left:7px}
+.top .hero,.top .channelHero strong,.top .kpiValue{letter-spacing:-.055em}
+.top .delta{font-size:12px;line-height:17px}
+.top .delta span{font-size:11px}
+.visitComparison{display:flex;flex-direction:column;justify-content:center;flex:1 1 auto;min-height:38px;gap:5px}
+.top .visitComparison .progress{height:8px;margin-top:0}
+/* Previous-month marker: a hairline drops from the label and stops on the bar's top edge, never slicing through the fill. */
+.top .visitComparison .progress b{width:1px;height:11px;top:-11px;background:#9ca3af;border-radius:0}
+.top .visitComparison .visitScale{margin:0;font-size:11px}
+/* Previous-month value rides on the change line, so the scale stays a clean "0 → target" axis with nothing floating under the bar. */
+.top .delta{position:relative}
+.top .prevMark{position:relative;height:14px;font-size:11px;line-height:14px;color:var(--db-muted);margin-bottom:6px}
+.top .prevMark>span{position:absolute;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* Summary metrics: no dividers, and one shared value column so both numbers start on the same x. */
+.top>section[data-growth-summary] .metrics{display:grid;grid-template-columns:minmax(0,1fr) max-content;column-gap:8px;row-gap:0;margin-top:auto;padding-top:0;border-top:0}
+.top>section[data-growth-summary] .metrics>div,.top>section[data-growth-summary] .metrics>div:last-child{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:baseline;min-height:27px;padding:6px 0 0;border:0;line-height:16px;box-sizing:border-box}
+/* Only the row above Bounce rate keeps a divider, exactly like the acquisition card's total row. */
+.top>section[data-growth-summary] .metrics>div:last-child{border-top:1px solid var(--db-border)}
+.top>section[data-growth-summary] .metrics>div>span{font-size:12px;line-height:16px;color:var(--db-muted);min-width:0}
+.top>section[data-growth-summary] .metrics>div>strong{font-size:12px;line-height:16px;font-weight:600;letter-spacing:0;font-variant-numeric:tabular-nums;text-align:left;white-space:nowrap;margin:0;padding:0;justify-self:start;align-self:auto}
+.top .channelHero{gap:10px}
+.top .channelHero span{font-size:12px}
+.top>section[data-acquisition-mix] .channelList{grid-template-columns:minmax(78px,max-content) minmax(0,1fr) 44px;gap:3px 10px;flex:1 1 auto}
+.top .channelRow{font-size:12px;line-height:16px}
+.top .channelRow>strong{font-size:12px;text-align:right}
+.top .channelTrack{height:7px}
+.top>section[data-acquisition-mix] .channelTotal{min-height:27px;padding:6px 0 0;font-size:12px}
+.top>section[data-acquisition-mix] .channelTotal>strong{font-size:12px}
+.top .kpiGoal .goalChart{width:100%;max-width:none;margin-top:3px}
+.top .kpiGoal .patternHead>div{gap:5px}
+.top .kpiGoal .patternHead button{width:24px;height:24px;border-radius:5px}
+.top .kpiGoal .patternHead button:hover{background:#ffffff12}
+.top .kpiGoal .patternHead button:focus-visible{outline:2px solid #8ab4ff;outline-offset:1px}
+.top .kpiGoal:has([data-referral-ai-mix]) .patternHead button:hover{background:#e9edf2}
+@media(min-width:721px) and (max-height:850px){
+ .top>.card,.top>.pattern.kpiGoal{--overview-pad:15px;gap:4px}
+ .top .channelRow{line-height:13px;font-size:11px}
+ .top .channelRow>strong{font-size:11px}
+ .top>section[data-acquisition-mix] .channelList{gap:2px 8px}
+ .top .summaryMeta .summarySource,.top .summaryMeta .period{font-size:10px}
+}
+@media(min-width:721px) and (max-width:1100px){
+ .top>.card,.top>.pattern.kpiGoal{--overview-pad:12px}
+ .top .head{flex-wrap:wrap;gap:2px}
+ .top .summaryMeta{margin-left:auto}
+ .top .summaryMeta .summarySource,.top .summaryMeta .period{font-size:10px}
+ .top>section[data-acquisition-mix] .channelList{grid-template-columns:minmax(65px,max-content) minmax(0,1fr) 39px;column-gap:5px}
+ .top .channelRow,.top .channelRow>strong{font-size:10px}
+}
+@media(max-width:720px){.top>.card,.top>.pattern.kpiGoal{--overview-pad:16px}.top .summaryMeta .summarySource,.top .summaryMeta .period{font-size:10px}}
+
+/* overview-channel-fit: the Overview top row keeps the reference footprint (280px, 244px on short screens) so the
+   page stays one screen even when Vaneform reports more than seven acquisition channels. Extra channel rows share
+   the same card height instead of stretching it. */
+@media(min-width:1101px){
+ .top{grid-template-rows:280px}
+ .top>.card,.top>.pattern.kpiGoal{height:280px;min-height:280px}
+ .top>section[data-acquisition-mix] .channelList{flex:1 1 0;min-height:0;grid-auto-rows:minmax(0,1fr);align-content:stretch;gap:2px 10px;overflow:hidden}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(8)) .channelRow{font-size:11.5px;line-height:14px}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(8)) .channelRow>strong{font-size:11.5px}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(9)) .channelRow{font-size:11px;line-height:13px}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(9)) .channelRow>strong{font-size:11px}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(10)) .channelRow{font-size:10.5px;line-height:12px}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(10)) .channelRow>strong{font-size:10.5px}
+}
+@media(min-width:1101px) and (max-height:850px){
+ .top{grid-template-rows:244px}
+ .top>.card,.top>.pattern.kpiGoal{height:244px;min-height:244px}
+ .top>section[data-acquisition-mix] .channelList{gap:1px 8px}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(8)) .channelRow{font-size:10.5px;line-height:12px}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(8)) .channelRow>strong{font-size:10.5px}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(9)) .channelRow{font-size:10px;line-height:11px}
+ .top>section[data-acquisition-mix] .channelList:has(> .channelRow:nth-child(9)) .channelRow>strong{font-size:10px}
+}

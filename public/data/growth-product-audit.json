@@ -1,0 +1,185 @@
+{
+  "checkedAt": "2026-12-22",
+  "source": "https://wingassistant.com",
+  "sourceRead": "2026-12-22T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 2000000,
+  "perkOpens": 10000,
+  "registeredUsers": 2000000,
+  "livePerks": 10000,
+  "monthlyVisitors": 106180,
+  "monthlyOpens": 0,
+  "catalogueCount": 5,
+  "top": [
+    [
+      "wing assistant",
+      5590
+    ],
+    [
+      "agencies for va bookkeepers",
+      400
+    ],
+    [
+      "wing assistant jobs",
+      210
+    ],
+    [
+      "wing assistant jobs graphic designer",
+      210
+    ],
+    [
+      "wings assistant",
+      140
+    ]
+  ],
+  "issues": [
+    {
+      "id": "no-pricing-url",
+      "severity": "medium",
+      "url": "https://wingassistant.com/pricing",
+      "title": "There is no standalone pricing page; the Pricing nav item is an in-page anchor",
+      "titleKo": "독립된 가격 페이지가 없다. 상단 'Pricing' 메뉴는 홈 앵커(#pricing)다",
+      "reproduce": "Open https://wingassistant.com/pricing in a browser and look at the address bar and page title; then check where the Pricing item in the top navigation points.",
+      "reproduceKo": "브라우저에서 https://wingassistant.com/pricing 를 열어 주소창과 페이지 제목을 확인하고, 상단 Pricing 메뉴의 링크 대상을 본다.",
+      "observed": "The /pricing URL resolves to the homepage (same title Hire Managed Virtual Assistants - Wing Assistant) and navigation links point to #pricing. Pricing exists only as a section inside the homepage, below the case-study blocks.",
+      "observedKo": "/pricing 주소는 홈페이지로 리디렉션된다(제목까지 동일). 내비게이션 링크도 #pricing 앵커다. 가격표는 긴 홈페이지의 케이스 스터디 섹션 아래에만 존재한다.",
+      "impact": "Prospects and ads cannot deep-link a price sheet; the pricing section is buried and every comparison page returns to the top of the homepage instead of a citable price table.",
+      "impactKo": "가격표를 딥링크할 수 없고, 광고·비교 페이지에서 본 가격표로 바로 보내지 못한다.",
+      "recommendation": "Publish a real /pricing page that reuses the tier table, keep the homepage pricing summary with a 'See full pricing' link, and point the nav item there.",
+      "recommendationKo": "티어 표를 담은 실제 /pricing 페이지를 분리하고, 홈 요약에는 '전체 가격 보기' 링크를 걸어 내비게이션을 그쪽으로 연결할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "under-8-per-hour",
+      "severity": "medium",
+      "url": "https://wingassistant.com/",
+      "title": "'Under $8/hr' headline only works for the full-time plan",
+      "titleKo": "'시간당 $8 미만' 문구는 풀타임 플랜에서만 성립한다",
+      "reproduce": "Read the meta description / hero claim of the homepage, then price out the entry part-time plan: $699 per month for 80 hours.",
+      "reproduceKo": "홈페이지 메타 설명·히어로의 'under $8/hr' 문구를 읽고, 파트타임 $699/80시간 플랜으로 시간당 단가를 계산해 본다.",
+      "observed": "Page meta says 'Hire top virtual assistants worldwide for under $8/hr'; the pricing cards show GVA Part-Time $699/mo for 80 hours (= $8.74/hr) and GVA Full-Time $999/mo for 160 hours (= $6.24/hr). The cheapest plan a first-time visitor can click is above the advertised rate.",
+      "observedKo": "메타 설명은 'under $8/hr'를 내세우지만, 가장 낮은 문턱인 파트타임 플랜은 $699/80시간으로 시간당 $8.74다. 시간당 $8 미만은 풀타임($999/160시간 = $6.24)에서만 나온다.",
+      "impact": "Price-sensitive visitors compute $8.74 and feel the headline is misleading right where the buying decision happens.",
+      "impactKo": "가격에 민감한 방문객이 $8.74를 계산해 광고 문구와 어긋난다고 느낀다.",
+      "recommendation": "Qualify the claim ('from $6.24/hr on full-time plans') or show the effective hourly rate next to each plan card.",
+      "recommendationKo": "문구를 '풀타임 기준 시간당 $6.24부터'처럼 조건부로 바꾸거나, 각 플랜 카드에 환산 시간당 단가를 표기할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "tier-discovery",
+      "severity": "medium",
+      "url": "https://wingassistant.com/advanced-tiers/",
+      "title": "Guided / Independent / Strategic tiers are invisible from the homepage pricing block",
+      "titleKo": "Guided/Independent/Strategic 티어가 홈 가격 블록에서는 보이지 않는다",
+      "reproduce": "Scroll the homepage pricing section (only two General Virtual Assistant cards), then find the tier table at /advanced-tiers/.",
+      "reproduceKo": "홈의 가격 섹션에는 General Virtual Assistant 두 장만 있고, 3단 티어 표는 /advanced-tiers/ 페이지에만 따로 있다.",
+      "observed": "Homepage shows only GVA Part-Time $699 and Full-Time $999 with no mention of tiers, while /advanced-tiers/ lists Guided/Independent/Strategic pricing from $699 up to $4,000/mo across many roles (EA, E-Commerce and more). The pricing block does not link to the tier page.",
+      "observedKo": "홈에는 $699·$999 두 장만 있고 티어 언급이 없는데, 티어 페이지에는 $699부터 $4,000까지 역할별 3단 가격이 있다. 가격 블록에서 티어 페이지로 가는 링크가 없다.",
+      "impact": "Buyers who need a senior or specialist assistant see only the cheapest two options and may bounce to a competitor comparison page.",
+      "impactKo": "시니어·전문 비서가 필요한 구매자는 가장 싼 두 옵션만 보고 이탈할 수 있다.",
+      "recommendation": "Add a 'Need a senior or specialist role? See tiers' link and a one-line tier explainer inside the homepage pricing block.",
+      "recommendationKo": "홈 가격 블록에 '시니어·전문직은 티어 보기' 링크와 티어 한 줄 설명을 추가할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "broken-compare-url",
+      "severity": "low",
+      "url": "https://wingassistant.com/wing-vs-myouutdesk/",
+      "title": "A sitemap-listed comparison page (vs MyOutDesk) redirects to the homepage",
+      "titleKo": "사이트맵에 올라간 MyOutDesk 비교 페이지가 홈으로 넘어간다",
+      "reproduce": "Load https://wingassistant.com/wing-vs-myouutdesk/ (listed in page-sitemap.xml) and compare with the compare hub card titled Wing Assistant vs MyOutDesk.",
+      "reproduceKo": "page-sitemap.xml에 있는 /wing-vs-myouutdesk/ 를 열어 보고, 비교 허브의 MyOutDesk 카드와 대조한다.",
+      "observed": "The URL returns the homepage HTML (same byte size and title as https://wingassistant.com/) instead of a comparison page, while /wing-vs-magic/, /wing-vs-wishup/, /wing-vs-boldly/ and others load real articles.",
+      "observedKo": "이 주소는 비교 글이 아니라 홈페이지 HTML을 반환한다. 다른 wing-vs-* 페이지들은 정상 로드된다.",
+      "impact": "Loses a mid-funnel comparison query and sends paid or referral traffic to the top of the homepage.",
+      "impactKo": "비교 검색 유입을 잃고 방문자를 홈 맨 위로 보내 버린다.",
+      "recommendation": "Fix the slug/redirect target (typo myouutdesk) and add a redirect/404 check to the sitemap generation.",
+      "recommendationKo": "슬러그 오타(myouutdesk)를 고치고 사이트맵 생성 시 301·404 검사를 넣을 것.",
+      "screenshot": null
+    },
+    {
+      "id": "review-badge-mismatch",
+      "severity": "low",
+      "url": "https://wingassistant.com/",
+      "title": "Review header cites Capterra + G2, but the badges show Google, Capterra, GoodFirms, Clutch",
+      "titleKo": "후기 헤더는 Capterra·G2를 말하지만 배지는 Google·Capterra·GoodFirms·Clutch다",
+      "reproduce": "Compare the Resources > Reviews nav blurb on the homepage with the four rating badges in the Highly Rated by Operations & Leadership Teams block.",
+      "reproduceKo": "홈 상단 Resources 메뉴의 후기 문구와 페이지 하단 평점 배지 4개를 비교해 본다.",
+      "observed": "Nav says '4.8 stars across 200+ verified reviews on Capterra and G2'; the badges read Google 4.5 (123), Capterra 4.7 (51), GoodFirms 4.8 (10), Clutch 4.8 (18) and no G2 count appears anywhere on the page. Trustpilot (4.3, 73 reviews) exists but is not shown.",
+      "observedKo": "메뉴에는 'Capterra와 G2에서 200+개 검증 리뷰 4.8점'이라 하지만 배지는 Google 4.5(123)·Capterra 4.7(51)·GoodFirms 4.8(10)·Clutch 4.8(18)이고 G2는 없다.",
+      "impact": "Inconsistent review provenance weakens the strongest trust signal for a $699+ monthly purchase.",
+      "impactKo": "후기 출처가 어긋나면 월 $699 이상 결제에서 가장 중요한 신뢰 신호가 약해진다.",
+      "recommendation": "Make the header and the badges name the same sources and counts, and add the G2 (or Trustpilot) badge.",
+      "recommendationKo": "문구와 배지의 출처·건수를 일치시키고 G2(또는 Trustpilot) 배지를 추가할 것.",
+      "screenshot": null
+    },
+    {
+      "id": "chat-window",
+      "severity": "low",
+      "url": "https://wingassistant.com/#pricing",
+      "title": "Live chat is staffed only 6-9 PM PST on weekdays",
+      "titleKo": "라이브 채팅 상담 시간이 평일 저녁 6~9시(PST)뿐이다",
+      "reproduce": "Look at the Need help? block beside the homepage pricing cards.",
+      "reproduceKo": "홈 가격 카드 옆 Need help? 블록을 본다.",
+      "observed": "The block reads 'Book a Meeting - Book anytime this week - Live Chat 6-9 PM PST weekdays', even though the product sells 24/7 coverage as a paid AI add-on.",
+      "observedKo": "'Book a Meeting' 옆에 'Live Chat 6-9 PM PST weekdays'라고 적혀 있다. 정작 판매 포인트는 24/7 대응 부가서비스다.",
+      "impact": "A buyer evaluating after hours (most of the US day, and all of APAC) gets no immediate answer from the pricing block.",
+      "impactKo": "영업시간 외 문의(미국 주간 대부분, APAC 전 시간대)는 가격 블록에서 즉시 답을 받지 못한다.",
+      "recommendation": "Show local time for the visitor, or replace the chat CTA with an async form or book-a-call option outside the window.",
+      "recommendationKo": "방문자 시간대를 표시하거나, 상담 시간 외에는 비동기 폼·예약 링크로 대체할 것.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "yearly applicants",
+      "labelKo": "연간 지원자",
+      "display": "2M+",
+      "value": 2000000,
+      "sourceUrl": "https://wingassistant.com/",
+      "quote": "handpicked from 2M+ yearly applicants, expertly trained, and fully supervised by Wing."
+    },
+    {
+      "label": "customers",
+      "labelKo": "고객사",
+      "display": "10,000+",
+      "value": 10000,
+      "sourceUrl": "https://wingassistant.com/",
+      "quote": "Trusted by 10,000+ businesses"
+    },
+    {
+      "label": "active assistants",
+      "labelKo": "활동 중인 비서",
+      "display": "10,000+",
+      "value": 10000,
+      "sourceUrl": "https://wingassistant.com/",
+      "quote": "Powering 10,000+ Companies ... 10,000+ Active Assistants"
+    },
+    {
+      "label": "specialist roles",
+      "labelKo": "전문 직무 수",
+      "display": "155 roles",
+      "value": 155,
+      "sourceUrl": "https://wingassistant.com/",
+      "quote": "155 specialist roles across every function and 27 industries."
+    },
+    {
+      "label": "average rating",
+      "labelKo": "평균 평점",
+      "display": "4.8 / 5",
+      "value": 4.8,
+      "sourceUrl": "https://wingassistant.com/",
+      "quote": "4.8 stars across 200+ verified reviews on Capterra and G2."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "yearly applicants",
+    "registeredUsersKo": "연간 지원자",
+    "perkOpensEn": "customers",
+    "perkOpensKo": "고객사",
+    "livePerksEn": "active assistants",
+    "livePerksKo": "활동 중인 비서",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

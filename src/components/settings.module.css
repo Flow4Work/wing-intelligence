@@ -1,0 +1,31 @@
+.settingsPage{width:100%;min-width:0;display:flex;flex-direction:column}
+.settingsPage :global(.page-head),.settingsPage :global(.tabs){flex:none}
+.content{min-width:0}
+.general{display:grid;gap:16px;align-content:start}
+.rows{padding:0 16px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;padding:10px 0;border-bottom:1px solid var(--line);min-width:0}
+.row:last-child{border-bottom:0}
+.actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;min-width:0}
+.actions input{width:min(280px,40vw);min-width:0;margin:0}
+.settingsPage :global(.integration-settings){max-width:none;overflow:visible;min-height:0}
+@media(min-width:1101px){
+ :global(.workspace-body .page-content):has(>.settingsPage){height:100dvh;box-sizing:border-box;max-width:1480px;width:100%;padding-block:16px 12px;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+ .settingsPage{flex:1;min-height:0}
+ .content::-webkit-scrollbar{width:12px}
+ .content::-webkit-scrollbar-thumb{background:var(--border);border:3px solid transparent;background-clip:padding-box;border-radius:8px}
+ .content{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable;margin-inline-end:-12px}
+}
+@media(max-width:680px){.row{gap:8px;flex-wrap:wrap}.actions{margin-left:auto}.actions input{width:min(210px,45vw)}}
+.settingsPage :global(.integration-settings){gap:16px}
+.settingsPage :global(.integration-group){gap:7px}
+.settingsPage :global(.integration-line){min-height:58px;padding:10px 14px}
+.settingsPage :global(.integration-symbol){width:34px;height:34px}
+@media(max-width:680px){
+ .settingsPage :global(.integration-toolbar){align-items:flex-start;flex-wrap:wrap}
+ .settingsPage :global(.integration-line){display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:8px 10px;padding:10px}
+ .settingsPage :global(.integration-copy){grid-column:2/-1}
+ .settingsPage :global(.integration-line .button){grid-column:3;justify-self:end}
+ .settingsPage :global(.integration-line .status){grid-column:2;justify-self:start}
+ .settingsPage :global(.integration-fields){grid-template-columns:minmax(0,1fr)}
+ .settingsPage :global(.integration-editor-head),.settingsPage :global(.integration-editor-actions){flex-wrap:wrap}
+}

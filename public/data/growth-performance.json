@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-22",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/wingassistant-com",
+  "crosscheck": "https://www.similarweb.com/website/wingassistant.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 121321,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 106180,
+      "mom": -12.48
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      46.4
+    ],
+    [
+      "Search",
+      "검색",
+      19.4
+    ],
+    [
+      "Social",
+      "소셜",
+      9
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      8.7
+    ],
+    [
+      "Referrals",
+      "추천 링크",
+      6.1
+    ],
+    [
+      "Email",
+      "이메일",
+      5.3
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      2.6
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      2.4
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      38.9
+    ],
+    [
+      "Philippines",
+      "필리핀",
+      26.3
+    ],
+    [
+      "India",
+      "인도",
+      13.4
+    ],
+    [
+      "Nigeria",
+      "나이지리아",
+      2.6
+    ],
+    [
+      "Bangladesh",
+      "방글라데시",
+      2.4
+    ],
+    [
+      "Others",
+      "기타",
+      16.4
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 67,
+    "pagesPerVisit": 3.37,
+    "bounceRate": 43.01
+  },
+  "funnelSource": "https://jobs.lever.co/getwingapp/aa0610df-7694-427f-b1bf-53b65df5cb2e",
+  "terms": "https://wingassistant.com/#pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/wingassistant.com/overview/"
+  },
+  "targets": {
+    "visits": 150000,
+    "bounceRate": 42,
+    "referralAI": 12
+  },
+  "baselineVisits": 106180
+}

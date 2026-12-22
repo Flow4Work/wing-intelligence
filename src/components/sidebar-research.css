@@ -1,0 +1,50 @@
+.sidebar .research-side-nav{border-top:0;padding-top:0;margin:0 0 8px;gap:2px}
+.sidebar .research-side-trigger .research-side-chevron{width:13px;height:13px;flex:0 0 13px;margin-left:auto;transition:transform .15s}
+.sidebar .research-side-trigger[aria-expanded=true] .research-side-chevron{transform:rotate(180deg)}
+.sidebar .research-side-nav #research-side-links:not([hidden]){display:grid;gap:2px;padding-left:20px}
+.sidebar .research-side-nav #research-side-links[hidden]{display:none}
+.sidebar .research-side-nav #research-side-links a{min-height:32px;font-size:12px;padding:0 8px}
+.sidebar .research-side-nav #research-side-links a span{white-space:normal;overflow-wrap:normal}
+.sidebar .research-side-nav .research-side-trigger{gap:7px;font-size:13px}
+.sidebar .research-side-nav .research-side-trigger span{flex:1;white-space:normal}
+
+/* Shared sidebar identity: one icon axis and one text axis. */
+.sidebar .brand-link .workspace-brand{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:10px;align-items:center}
+.sidebar .workspace-brand .workspace-brand-character{display:block;width:28px;height:28px;max-width:none;object-fit:contain;justify-self:center;border-radius:0}
+.sidebar .workspace-brand-copy{gap:3px;align-items:flex-start}
+.sidebar .workspace-brand-name{font-size:12.5px;line-height:1.25;gap:5px}
+.sidebar .workspace-brand-name strong{order:-1;letter-spacing:-.02em}
+.sidebar .workspace-brand-description{font-size:10.5px;line-height:1.3;letter-spacing:-.015em}
+/* Unified sidebar */
+.sidebar .brand-link .workspace-brand{grid-template-columns:28px minmax(0,1fr);column-gap:10px;min-height:28px}
+.sidebar .workspace-brand-name{font-size:12.5px;line-height:1.25}
+.sidebar .workspace-brand-name strong{font-weight:600;letter-spacing:-.02em}
+.sidebar .main-nav a,.sidebar .util-nav .nav-button,.sidebar .research-side-nav .research-side-trigger{min-height:38px;padding:0 10px;gap:10px;font-size:14px;font-weight:450}
+.sidebar .main-nav a[aria-current=page]{font-weight:550}
+.sidebar .main-nav a>svg,.sidebar .main-nav button>svg:not(.research-side-chevron){width:18px;height:18px;flex:0 0 18px;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;color:var(--secondary)}
+.sidebar .main-nav .research-side-chevron{width:13px;height:13px;flex:0 0 13px;stroke-width:1.65;color:var(--secondary)}
+.sidebar .research-side-nav .research-side-trigger span{white-space:nowrap}
+.sidebar .sidebar-bottom .nav-hint{display:inline-flex;align-items:center;justify-content:flex-end;gap:5px;font-size:12px;font-weight:400;line-height:1.35;color:var(--mute)}
+.sidebar .nav-language-flag{display:block;width:16px;height:11px;flex:0 0 16px;object-fit:cover;border-radius:2px;outline:1px solid rgba(127,127,127,.2)}
+.sidebar .research-side-nav #research-side-links:not([hidden]){padding-left:28px}
+.sidebar .research-side-nav #research-side-links a{font-size:12px;min-height:32px}
+
+/* Spacious, single-icon preference rows */
+.sidebar .sidebar-bottom{padding-inline:10px;padding-bottom:max(16px,env(safe-area-inset-bottom))}
+.sidebar .sidebar-bottom .util-nav{gap:4px;padding-top:10px}
+.sidebar .sidebar-bottom .research-side-nav{padding-top:0;margin-bottom:10px}
+.sidebar .sidebar-bottom .nav-button,.sidebar .sidebar-bottom .util-nav>a{min-height:44px;padding-inline:10px;gap:10px}
+.sidebar .sidebar-bottom .nav-hint{margin-left:auto;flex-shrink:0;font-size:12px;white-space:nowrap}
+.sidebar .nav-language-icon{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;flex:0 0 18px}
+.sidebar .nav-language-icon .nav-language-flag{width:18px;height:12px;flex:0 0 18px;border-radius:2px;object-fit:cover}
+/* Language / Appearance rows: fixed icon column, label column, right-aligned value column */
+.sidebar .sidebar-bottom .util-nav:not(.research-side-nav)>.nav-button{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;column-gap:10px;width:100%}
+.sidebar .sidebar-bottom .util-nav:not(.research-side-nav)>.nav-button>.nav-hint{margin-left:0;justify-self:end;text-align:right}
+.sidebar .sidebar-bottom .util-nav:not(.research-side-nav)>.nav-button>svg{width:18px;height:18px}
+
+/* Two-line sidebar brand (Company Agent / Leo's Portfolio) with long-name safety */
+.sidebar .brand-link{min-width:0}
+.sidebar .workspace-brand-copy{min-width:0;max-width:100%}
+.sidebar .workspace-brand-name{min-width:0;max-width:100%}
+.sidebar .workspace-brand-name strong{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sidebar .workspace-brand-description{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

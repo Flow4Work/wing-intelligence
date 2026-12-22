@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://jobs.lever.co/getwingapp/aa0610df-7694-427f-b1bf-53b65df5cb2e",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "onboarding_started",
+      "New account created and lands on the first-run setup",
+      "server",
+      "plan,locale,signup_source"
+    ],
+    [
+      "business_profile_submitted",
+      "Customer submits website or business details for agent training",
+      "client",
+      "module,industry,has_phone_number"
+    ],
+    [
+      "agent_training_started",
+      "Website-to-agent training job is kicked off",
+      "server",
+      "module,train_source"
+    ],
+    [
+      "agent_training_completed",
+      "Training job finishes successfully",
+      "server",
+      "module,duration_bucket,page_count"
+    ],
+    [
+      "agent_training_failed",
+      "Training job ends in an error",
+      "server",
+      "module,error_code"
+    ],
+    [
+      "test_call_made",
+      "Customer places a test call to their AI receptionist",
+      "server",
+      "module,channel"
+    ],
+    [
+      "first_live_call",
+      "First real inbound call or chat answered by the AI agent",
+      "server",
+      "module,plan,minutes_bucket"
+    ],
+    [
+      "checklist_step_completed",
+      "A first-run checklist item is marked done",
+      "client",
+      "step_id,step_index"
+    ],
+    [
+      "in_app_tour_step_viewed",
+      "New account sees an in-app tour step",
+      "client",
+      "tour_id,variant,step_index"
+    ],
+    [
+      "in_app_tour_completed",
+      "Account finishes or dismisses the in-app tour",
+      "client",
+      "tour_id,variant,outcome"
+    ],
+    [
+      "second_module_enabled",
+      "Account turns on a second Central module",
+      "server",
+      "from_module,to_module"
+    ],
+    [
+      "crm_handoff_completed",
+      "Call or chat record written to CRM with all required fields",
+      "server",
+      "module,connection_type,field_error"
+    ]
+  ]
+}

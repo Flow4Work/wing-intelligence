@@ -1,0 +1,12 @@
+.campaign-flame,.campaign-lightning{flex-shrink:0;overflow:visible;display:inline-block;vertical-align:-3px}
+.campaign-flame-outer,.campaign-flame-inner{transform-box:fill-box;transform-origin:50% 100%}
+.campaign-flame-outer{animation:campaign-flame-flicker 1.25s ease-in-out infinite;filter:drop-shadow(0 0 1.5px #f0642b66)}
+.campaign-flame-inner{animation:campaign-flame-core .95s ease-in-out infinite}
+@keyframes campaign-flame-flicker{0%,100%{transform:rotate(-5deg) scale(.96,.95)}25%{transform:rotate(5deg) scale(.94,1.11)}48%{transform:rotate(-3deg) scale(1.07,.97)}72%{transform:rotate(3deg) scale(.98,1.08)}}
+@keyframes campaign-flame-core{0%,100%{transform:scale(.87,.88);opacity:.85}38%{transform:scale(1.07,1.14);opacity:1}70%{transform:scale(.94,.96);opacity:.96}}
+.campaign-lightning-bolt,.campaign-lightning-shine{transform-box:fill-box;transform-origin:center}
+.campaign-lightning-bolt{animation:campaign-lightning-pulse 2.4s ease-in-out infinite}
+.campaign-lightning-shine{animation:campaign-lightning-shine 2.4s ease-in-out infinite}
+@keyframes campaign-lightning-pulse{0%,100%{transform:scale(1);filter:drop-shadow(0 0 .5px #E5A21A33)}45%{transform:scale(1.08);filter:drop-shadow(0 0 2.5px #E5A21A99)}57%{transform:scale(.98);filter:drop-shadow(0 0 1px #E5A21A55)}}
+@keyframes campaign-lightning-shine{0%,100%{opacity:.48}45%{opacity:1}65%{opacity:.72}}
+@media(prefers-reduced-motion:reduce){.campaign-flame-outer,.campaign-flame-inner,.campaign-lightning-bolt,.campaign-lightning-shine{animation:none}}

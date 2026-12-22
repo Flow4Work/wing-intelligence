@@ -1,0 +1,3 @@
+import {ArrowUp,ArrowDown,ChevronLeft,ChevronRight,Minus,TrendingUp,TrendingDown,LoaderCircle, type LucideProps} from 'lucide-react';
+const icons={ArrowUpIcon:ArrowUp,ArrowDownIcon:ArrowDown,ChevronLeftIcon:ChevronLeft,ChevronRightIcon:ChevronRight,MinusIcon:Minus,TrendingUpIcon:TrendingUp,TrendingDownIcon:TrendingDown,LoaderCircleIcon:LoaderCircle};
+export function IconPlaceholder({lucide,tabler: _t,hugeicons: _h,phosphor: _p,remixicon: _r,...props}:LucideProps&{lucide:string;tabler?:string;hugeicons?:string;phosphor?:string;remixicon?:string}){const Icon=icons[lucide as keyof typeof icons]||Minus;return <Icon {...props}/>;}

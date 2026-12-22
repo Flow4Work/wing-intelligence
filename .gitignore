@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# next.js build output (local dev + parallel release builds)
+.next/
+.next-*/
+.next-route-flash-qa/
+*.tsbuildinfo
+tsconfig.parallel-*.json
+
+# local environment (never commit secrets)
+.env*
+!.env.example
+
+# local SQLite working copy (seed/workspace.sqlite is the deployment snapshot)
+/data/
+
+# local tooling
+.vercel
+.parallel/
+*.pid
+*.log
+*.err
+
+# internal research / factory workspace
+.research/
+factory/
+*.bak
+
+# sqlite WAL sidecars and staging files (the committed seed is a checkpointed snapshot)
+seed/*-shm
+seed/*-wal
+seed/*.tmp*

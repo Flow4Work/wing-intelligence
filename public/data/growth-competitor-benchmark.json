@@ -1,0 +1,103 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Wing",
+      "domain": "wingassistant.com",
+      "visits": 106180,
+      "mom": -12.48,
+      "search": 19.4,
+      "direct": 46.4,
+      "source": "https://vaneform.com/e/wingassistant-com",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Athena",
+      "domain": "athena.com",
+      "visits": 138400,
+      "mom": -19.7,
+      "search": 34,
+      "direct": 22.6,
+      "source": "https://vaneform.com/e/athena-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Executive-assistant matching service for founders and executives; Wing runs a head-to-head comparison page against it."
+    },
+    {
+      "name": "Time Etc",
+      "domain": "timeetc.com",
+      "visits": 87670,
+      "mom": 10.09,
+      "search": 10,
+      "direct": 66,
+      "source": "https://vaneform.com/e/timeetc-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "US-based virtual assistant plans sold in hourly bundles with a dedicated assistant."
+    },
+    {
+      "name": "Boldly",
+      "domain": "boldly.com",
+      "visits": 61370,
+      "mom": -8.92,
+      "search": 15.7,
+      "direct": 66.4,
+      "source": "https://vaneform.com/e/boldly-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Premium subscription staffing with US-based executive assistants and specialists."
+    },
+    {
+      "name": "MyOutDesk",
+      "domain": "myoutdesk.com",
+      "visits": 32630,
+      "mom": -34.19,
+      "search": 7.4,
+      "direct": 68.3,
+      "source": "https://vaneform.com/e/myoutdesk-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Managed outsourcing of dedicated virtual assistants, strong in real estate; tiered managed plans."
+    },
+    {
+      "name": "Zirtual",
+      "domain": "zirtual.com",
+      "visits": 31920,
+      "mom": -20.16,
+      "search": 12,
+      "direct": 72.3,
+      "source": "https://vaneform.com/e/zirtual-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "US-based dedicated virtual assistants sold in monthly hour plans."
+    },
+    {
+      "name": "Prialto",
+      "domain": "prialto.com",
+      "visits": 28450,
+      "mom": 2.22,
+      "search": 25.4,
+      "direct": 34.9,
+      "source": "https://vaneform.com/e/prialto-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Managed virtual assistant 'unit' (55 hours/month) with an engagement manager and team-based backup."
+    },
+    {
+      "name": "MyTasker",
+      "domain": "mytasker.com",
+      "visits": 18210,
+      "mom": -14.39,
+      "search": 6.6,
+      "direct": 74.5,
+      "source": "https://vaneform.com/e/mytasker-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Offshore virtual assistant agency selling monthly task-hour packages."
+    }
+  ]
+}

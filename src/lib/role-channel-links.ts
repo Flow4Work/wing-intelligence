@@ -1,0 +1,18 @@
+export const roleChannels: Record<string, {name:string; url:string; icon?:string}> = {
+  youtube: {name:'YouTube Shorts / Studio',url:'https://studio.youtube.com/'},
+  instagram: {name:'Instagram Reels',url:'https://www.instagram.com/reels/'},
+  tiktok: {name:'TikTok Studio',url:'https://www.tiktok.com/tiktokstudio'},
+  meta: {name:'Meta Business Suite',url:'https://business.facebook.com/',icon:'meta'},
+  metaads: {name:'Meta Ads Manager',url:'https://www.facebook.com/adsmanager/',icon:'meta'},
+  searchconsole: {name:'Google Search Console',url:'https://search.google.com/search-console/',icon:'searchconsole'},
+  appstore: {name:'App Store Connect',url:'https://appstoreconnect.apple.com/',icon:'appstore'},
+  analytics: {name:'PostHog',url:'https://app.posthog.com/'},
+  googleads: {name:'Google Ads',url:'https://ads.google.com/'},
+  gmail: {name:'Gmail',url:'https://mail.google.com/'},
+  docs: {name:'Google Docs',url:'https://docs.google.com/'},
+  github: {name:'GitHub',url:'https://github.com/'},
+  reddit: {name:'Reddit',url:'https://www.reddit.com/'},
+  slack: {name:'Slack',url:'https://slack.com/'},
+  x: {name:'X',url:'https://x.com/'},
+  discord: {name:'Discord',url:'https://discord.com/'},
+};

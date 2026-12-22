@@ -1,0 +1,20 @@
+/* Creator Scout table and profile layout. */
+table.kol-v2-table th.kol-col-creator{width:180px}
+table.kol-v2-table th.kol-col-country{width:9.6%}
+table.kol-v2-table th.kol-col-category{width:14.2%}
+table.kol-v2-table th.kol-col-subs{width:7.5%}
+table.kol-v2-table th.kol-col-avg{width:9.5%}
+table.kol-v2-table th.kol-col-score{width:11.7%}
+table.kol-v2-table th.kol-col-last{width:176px}
+table.kol-v2-table th.kol-col-creator,
+table.kol-v2-table th.kol-col-country,
+table.kol-v2-table th.kol-col-category,
+table.kol-v2-table th.kol-col-subs,
+table.kol-v2-table th.kol-col-avg,
+table.kol-v2-table th.kol-col-score{padding-inline:10px}
+table.kol-v2-table th.kol-col-subs .kol-sort-button,
+table.kol-v2-table th.kol-col-avg .kol-sort-button,
+table.kol-v2-table th.kol-col-score .kol-sort-button{gap:4px}
+table.kol-v2-table td.kol-category-cell{max-width:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+table.kol-v2-table td.kol-category-cell .kol-category{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.kol-profile-dialog .overlay-body{overflow:auto}

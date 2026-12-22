@@ -1,0 +1,96 @@
+/* Current project: shadcncraft HR dashboard computed styling, scoped to this card. */
+.plan{container-type:inline-size;min-width:0;min-height:0;align-self:stretch;display:flex;flex-direction:column;border-radius:14px!important;padding:14px 16px!important;gap:12px!important}
+.header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:none;min-height:22px}
+.header h2{font-size:16px;font-weight:500;line-height:22px;letter-spacing:0;margin:0}
+.header a{color:var(--db-text);text-decoration:none;font-size:12px;font-weight:500;padding:4px 8px;border-radius:8px;white-space:nowrap}
+.header a:hover{background:var(--db-track)}
+.content{display:flex;gap:24px;flex:1;min-height:0;align-items:stretch}
+.project{display:flex;flex-direction:column;justify-content:space-between;gap:12px;flex:0 0 31%;max-width:256px;min-width:0;border-radius:10px;background:#f3f3f3;padding:14px}
+:global(html[data-theme=dark]) .project{background:var(--db-track)}
+.projectHeading{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.projectTitle{display:flex;align-items:center;gap:4px;min-width:0}
+.projectTitle svg{color:#155dfb;flex:none;width:18px;height:18px}
+.projectTitle h3{font-size:18px;font-weight:600;letter-spacing:-.5px;line-height:24px;margin:0;overflow-wrap:anywhere}
+.status{display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;line-height:16px;border:1px solid var(--db-border);border-radius:26px;padding:1px 8px;white-space:nowrap;color:var(--db-text)}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field>span,.projectMeta span{font-size:12px;color:var(--db-muted);line-height:16px}
+.field strong,.projectMeta strong{font-weight:500;font-size:14px;line-height:19px;overflow-wrap:anywhere}
+.projectMeta{display:flex;align-items:center;gap:10px;min-width:0}
+.projectMeta>svg{color:var(--db-muted);flex:none;width:24px;height:24px}
+.projectMeta>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.viewPlan{display:flex;align-items:center;justify-content:center;height:28px;flex:none;padding:0 10px;border:1px solid var(--db-border);border-radius:8px;background:var(--db-card);color:var(--db-text);text-decoration:none;font-size:12.8px;font-weight:500;transition:background .15s}
+.viewPlan:hover{background:var(--db-tint);color:var(--db-blue)}
+.viewPlan:focus-visible,.header a:focus-visible{outline:2px solid var(--db-blue);outline-offset:2px}
+.detail{display:flex;flex:1;flex-direction:column;gap:14px;justify-content:flex-start;min-width:0}
+.milestones{display:flex;flex-direction:column;gap:10px;min-width:0;flex:1}
+.milestones h4{margin:0;font-size:14px;line-height:20px;font-weight:600;color:var(--db-muted)}
+.milestones ul{list-style:none;padding:0;margin:0;display:flex;flex:1;flex-direction:column;justify-content:space-between;gap:8px}
+.milestones li{min-width:0;display:flex;flex-direction:column;gap:5px}
+.milestoneLine{display:flex;gap:8px;align-items:baseline;font-size:14px;line-height:20px}
+.milestoneLine>span{flex:1;min-width:0;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.milestoneLine time{font-size:12px;line-height:16px;color:var(--db-muted);white-space:nowrap}
+.milestoneLine strong{font-size:12px;line-height:16px;font-weight:400;text-align:right;min-width:30px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.progress{height:4px;flex:none;border-radius:99px;background:#f3f3f3;overflow:hidden}
+:global(html[data-theme=dark]) .progress{background:var(--db-track)}
+.progress i{height:100%;display:block;background:#155dfb;transition:width .2s}
+.completion{display:flex;flex:none;flex-direction:column;gap:8px;min-width:0}
+.completion>span{font-size:12px;line-height:16px;color:var(--db-muted)}
+.completion dl{display:flex;margin:0;gap:16px}
+.completion dl>div{display:flex;flex:1;flex-direction:column-reverse;gap:4px;min-width:0}
+.completion dl>div+div{border-inline-start:1px solid var(--db-border);padding-inline-start:16px}
+.completion dt{font-size:12px;line-height:16px;color:var(--db-muted)}
+.completion dd{font-size:24px;font-weight:600;line-height:24px;letter-spacing:-.6px;margin:0;font-variant-numeric:tabular-nums}
+@media(min-width:1101px){
+ .plan{padding:11px 16px!important;gap:9px!important}
+ .project{padding:12px;gap:8px}.projectHeading{gap:5px}
+ .projectTitle h3{font-size:17px;line-height:22px}
+ .detail{gap:12px}.milestones{gap:6px}.milestones ul{gap:5px}.milestones li{gap:4px}
+ .milestoneLine{font-size:13px;line-height:18px}
+ .completion{gap:5px}
+}
+@media(min-width:1101px) and (max-height:850px){
+ .plan{padding:9px 13px!important;gap:6px!important}.header h2{font-size:15px;line-height:20px}
+ .content{gap:18px}.project{padding:10px;gap:6px}.projectTitle h3{font-size:16px;line-height:20px}
+ .projectHeading{gap:4px}.field{gap:2px}.field strong,.projectMeta strong{font-size:13px;line-height:17px}.field>span,.projectMeta span{font-size:11px;line-height:14px}
+ .detail{gap:8px}.milestones{gap:5px}.milestones h4{font-size:13px;line-height:18px}.milestones ul{gap:4px}.milestones li{gap:3px}
+ .milestoneLine{font-size:12px;line-height:16px}.milestoneLine time,.milestoneLine strong{font-size:11px;line-height:14px}
+ .completion{gap:4px}.completion dd{font-size:22px;line-height:22px}.completion dt,.completion>span{font-size:11px;line-height:14px}
+}
+@container(max-width:500px){.content{gap:14px}.project{flex-basis:34%;padding:10px}.projectTitle h3{font-size:15px}.milestoneLine{gap:5px;font-size:12px}.milestoneLine time,.milestoneLine strong{font-size:11px}.completion dl{gap:10px}.completion dl>div+div{padding-inline-start:10px}}
+@container(max-width:400px){.content{flex-direction:column;gap:16px}.project{max-width:none;flex:auto;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:12px}.projectMeta{align-self:center}.viewPlan{align-self:end}.milestoneLine>span{white-space:normal}.milestones ul{gap:12px}.detail{gap:16px}.completion dd{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.progress i,.viewPlan{transition:none}}
+
+@media(min-width:1101px) and (min-height:851px){.plan{gap:8px!important}.detail{gap:8px}.milestones li{gap:3px}.milestones ul{gap:4px}.completion{gap:4px}}
+@media(min-width:1101px) and (max-height:850px){.projectMeta>svg{width:20px;height:20px}.projectMeta{gap:6px}}
+
+/* Give the roadmap its own natural height; the flow follows in the next row. */
+.plan{padding:16px!important;gap:16px!important;min-height:320px}
+.header h2{font-size:16px;line-height:22px}
+.content{gap:24px;align-items:stretch;flex:1}
+.project{padding:16px;gap:20px;justify-content:space-between;flex-basis:31%;max-width:256px}
+.focus{display:flex;flex-direction:column;gap:8px;min-width:0}
+.focus>span{font-size:12px;line-height:16px;color:var(--db-muted)}
+.focus h3{font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-.5px;margin:0;overflow-wrap:anywhere}
+.field{gap:5px}.field strong{font-size:14px;line-height:20px}
+.viewPlan{height:30px;gap:6px;font-size:13px}
+.detail{gap:20px;justify-content:flex-start}
+.milestones{flex:1;gap:12px}.milestones ul{gap:14px;justify-content:space-between}.milestones li{gap:7px}
+.milestoneLine{font-size:14px;line-height:20px;gap:8px}.milestoneLine time,.milestoneLine strong{font-size:12px;line-height:16px}
+.milestoneLine strong[data-preparing]{color:var(--db-blue);font-weight:500}
+.progress{height:4px}.progress[data-preparing] i{background:repeating-linear-gradient(135deg,#155dfb 0 7px,#4c85ff 7px 11px)}
+.completion{gap:8px}.completion dd{font-size:24px;line-height:24px}.completion dt,.completion>span{font-size:12px;line-height:16px}
+@container(max-width:540px){.content{gap:16px}.project{padding:12px;flex-basis:33%}.focus h3{font-size:17px}.milestoneLine{font-size:13px;gap:5px}.milestoneLine time,.milestoneLine strong{font-size:11px}}
+@container(max-width:400px){.content{flex-direction:column;gap:18px}.project{max-width:none;display:flex;flex:auto;gap:14px}.viewPlan{align-self:stretch}.milestoneLine>span{white-space:normal}.milestones ul{gap:14px}}
+
+/* Compact final density: preserve hierarchy without stretching content. */
+.plan{min-height:0!important;padding:12px 16px!important;gap:11px!important}
+.content{gap:20px;flex:1}
+.project{padding:13px;gap:16px;justify-content:flex-start;flex-basis:31%}
+.focus{gap:5px}.focus h3{font-size:18px;line-height:1.3}
+.field{gap:3px}.field strong{font-size:13px;line-height:18px}
+.viewPlan{margin-top:auto;height:28px;font-size:12px}
+.detail{gap:12px}.milestones{gap:8px}.milestones ul{gap:8px;justify-content:space-between}.milestones li{gap:4px}
+.milestoneLine{font-size:13px;line-height:18px}.milestoneLine time,.milestoneLine strong{font-size:11px;line-height:15px}
+.completion{gap:5px}.completion dd{font-size:23px;line-height:24px}.completion dt,.completion>span{font-size:11px;line-height:15px}
+@container(max-width:540px){.content{gap:14px}.project{padding:11px;gap:13px;flex-basis:33%}.focus h3{font-size:16px}.milestoneLine{font-size:12px;gap:5px}}
+@container(max-width:400px){.content{gap:14px}.project{gap:12px;flex:auto}.viewPlan{margin-top:0}.milestones ul{gap:9px}}

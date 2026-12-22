@@ -1,0 +1,150 @@
+.ef-panel{min-width:0;align-self:stretch}.ef-body{display:flex;flex-direction:column;gap:15px;padding:12px;flex:1}.ef-group{min-width:0;border-radius:8px;padding:0 2px 2px}.ef-group-head{display:flex;align-items:center;gap:8px;margin-bottom:7px}.ef-phase-index{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--raised,#f4f4f5);color:var(--st-muted);font-size:11px;font-weight:650}.ef-group-head strong{font-size:12px;font-weight:650}.ef-count{margin-left:auto;color:var(--st-muted);font-size:11px;font-variant-numeric:tabular-nums}.ef-icon,.ef-grip,.ef-add,.ef-title,.ef-steps{border:0;background:transparent;color:inherit;cursor:pointer;padding:0}.ef-icon,.ef-grip{display:grid;place-items:center;width:22px;height:22px;color:var(--st-muted);flex:none;border-radius:5px}.ef-grip{cursor:grab}.ef-icon:hover,.ef-grip:hover{background:var(--raised,#f4f4f5)}.ef-list{display:grid;gap:6px}.ef-task{border:1px solid var(--st-border);border-left:3px solid;border-radius:8px;padding:8px 8px 7px;min-width:0;background:var(--st-card);transition:background .12s,border-color .12s;cursor:grab}.ef-task-head{display:flex;align-items:center;gap:5px;min-width:0}.ef-title{font-size:12px;font-weight:600;text-align:left;flex:1;min-width:0;line-height:1.25;overflow-wrap:anywhere;cursor:pointer}.ef-marks{display:inline-flex;align-items:center;gap:3px;flex:none}.ef-mark{display:grid;place-items:center;width:22px;height:22px;border:1px solid var(--line,#e5e7eb);border-radius:50%;background:#fff;flex:none}.ef-mark img{width:13px;height:13px;object-fit:contain;pointer-events:none}.ef-check{width:17px;height:17px;border-radius:4px;border:1px solid var(--st-border);display:grid;place-items:center;background:transparent;color:inherit;flex:none;cursor:pointer;padding:0}.ef-check[aria-pressed=true]{background:#2563eb;border-color:#2563eb;color:#fff}.ef-steps{display:flex;align-items:center;gap:3px 5px;flex-wrap:wrap;margin:7px 0 0 26px;text-align:left;cursor:pointer}.ef-step-item{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;line-height:1.2;color:var(--st-muted)}.ef-step-item>span{padding:4px 5px;border-radius:4px;background:var(--raised,#f5f5f5);color:var(--ink,#242424)}.ef-step-item svg{color:#a0a0a0;flex:none}.ef-focused{background:color-mix(in srgb,#2563eb 5%,var(--st-card));outline:1px solid #2563eb66}.ef-drop{border-top:2px solid #2563eb}.ef-drop-group{outline:1px dashed #2563eb}.ef-moving{opacity:.45}.ef-empty{padding:12px;color:var(--st-muted);font-size:11px;border:1px dashed var(--st-border);border-radius:6px}.ef-add{display:inline-flex;align-items:center;gap:4px;font-size:12px;color:#2563eb}.ef-panel>header .ef-add{color:#2563eb}
+.ef-dialog{--st-muted:var(--muted,#777);display:grid;gap:16px;padding:2px 0 0;font-size:13px}.overlay-content:has(.ef-dialog){max-width:640px;width:min(640px,calc(100vw - 24px))}.overlay-content:has(.ef-dialog) .overlay-body{padding:18px 22px}.ef-dialog-summary{display:flex;align-items:center;gap:12px;background:var(--raised,#f5f5f5);border-radius:9px;padding:12px 14px}.ef-dialog-summary svg{color:#2563eb}.ef-dialog-summary div{display:flex;align-items:center;justify-content:space-between;flex:1;gap:8px}.ef-dialog-summary strong{font-size:14px}.ef-dialog-summary span{color:var(--st-muted);font-size:12px}.ef-field{display:grid;gap:6px;font-size:12px;font-weight:550;min-width:0}.ef-field input,.ef-step-editor input{height:38px;width:100%;min-width:0;border:1px solid var(--line,#ddd);border-radius:7px;background:var(--surface,#fff);color:inherit;padding:8px 10px;font:inherit;box-sizing:border-box}.ef-field input:focus,.ef-step-editor input:focus{outline:2px solid #2563eb55;outline-offset:1px}.ef-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ef-dialog-section{display:grid;gap:9px}.ef-section-head{display:flex;align-items:center;justify-content:space-between;font-size:13px}.ef-section-head>span{font-size:12px;color:var(--st-muted)}.ef-channel-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.ef-channel-picker>button{display:flex;align-items:center;gap:6px;padding:6px;border:1px solid var(--line,#ddd);background:transparent;color:inherit;border-radius:7px;font-size:11px;text-align:left;min-width:0;cursor:pointer}.ef-channel-picker>button[aria-pressed=true]{border-color:#2563eb;background:#2563eb0b}.ef-channel-picker>button:disabled{opacity:.45;cursor:not-allowed}.ef-channel-picker>button>span:nth-child(2){flex:1}.ef-channel-picker>button>svg{color:#2563eb;flex:none}.ef-step-editor{display:grid;gap:6px}.ef-step-editor>div{display:flex;align-items:center;gap:8px}.ef-step-editor>div>span{color:var(--st-muted);font-size:11px;font-variant-numeric:tabular-nums}.ef-step-editor input{height:34px;font-size:12px}.ef-dialog-footer{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line,#ddd);padding-top:14px}.ef-dialog-footer>span{flex:1}.ef-dialog-footer button{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line,#ddd);border-radius:7px;background:transparent;color:inherit;padding:8px 12px;font-size:12px;cursor:pointer}.ef-dialog-footer .ef-save{background:#171717;color:#fff;border-color:#171717}.ef-dialog-footer .ef-delete{color:#bc3d32;border-color:transparent}
+.mg-framed{gap:2px;flex-wrap:wrap}.mg-framed img{width:19px;height:19px;padding:3px;border-radius:50%;background:#fff}.mg-bar-label{padding-inline:2px}.mg-task.mg-highlight,.mg-bar-label.mg-highlight{color:#165cca;font-weight:700}
+@media(max-width:1500px){.ef-task-head{flex-wrap:wrap}.ef-task-head .ef-title{flex:1 1 45%}.ef-mark{width:20px;height:20px}.ef-mark img{width:12px;height:12px}}@media(max-width:640px){.ef-channel-picker{grid-template-columns:repeat(2,minmax(0,1fr))}.overlay-content:has(.ef-dialog) .overlay-body{padding:12px}.ef-body{padding:9px}}
+/* Single-line execution rows and compact overlapping channel marks. */
+.ef-body{gap:13px}
+.ef-task-head{flex-wrap:nowrap;gap:5px}
+.ef-task-head .ef-title{flex:1 1 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;overflow-wrap:normal}
+.ef-task-head .ef-marks{gap:0;isolation:isolate}
+.ef-task-head .ef-mark{width:20px;height:20px;border:1px solid #dedede}
+.ef-task-head .ef-mark+.ef-mark{margin-inline-start:-5px}
+.ef-task-head .ef-mark:hover{position:relative;z-index:2}
+.ef-task-head .ef-mark img{width:12px;height:12px}
+.ef-steps{flex-wrap:nowrap;white-space:nowrap;gap:4px;max-width:calc(100% - 26px);min-width:0;overflow:hidden}
+.ef-step-item{min-width:0;flex:0 1 auto;gap:3px;white-space:nowrap;overflow:hidden}
+.ef-step-item>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:3px 5px}
+.ef-step-item svg{width:10px;height:10px}
+ 
+/* Roadmap execution: readable task rhythm, phase-local add actions. */
+.ef-panel .ef-body{--ef-row-pad:clamp(7px,1vh,11px);display:flex;flex-direction:column;gap:clamp(12px,1.6vh,22px);padding:14px 16px 16px;min-height:0;overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.ef-panel .ef-group{flex:none;min-width:0;padding:0}
+.ef-panel .ef-group-head{gap:8px;margin:0 0 8px}
+.ef-panel .ef-phase-index{width:24px;height:24px;font-size:11px}
+.ef-panel .ef-group-head strong{font-size:13px;font-weight:650}
+.ef-panel .ef-count{font-size:12px;padding-right:2px}
+.ef-panel .ef-list{gap:6px}
+.ef-panel .ef-task{padding:var(--ef-row-pad) 10px;border-radius:8px}
+.ef-panel .ef-task-head{gap:7px;min-height:20px}
+.ef-panel .ef-grip{width:20px;height:22px}
+.ef-panel .ef-title{font-size:12px;line-height:1.35}
+.ef-panel .ef-task-head .ef-mark{width:21px;height:21px}
+.ef-panel .ef-check{width:18px;height:18px;margin-left:3px}
+.ef-panel .ef-steps{margin:5px 0 0 27px;max-width:calc(100% - 27px);gap:5px;overflow-x:auto;scrollbar-width:none}
+.ef-panel .ef-steps::-webkit-scrollbar{display:none}
+.ef-panel .ef-step-item{flex:none;font-size:11px;gap:4px}
+.ef-panel .ef-step-item>span{padding:3px 5px}
+.ef-panel .ef-group-add{display:flex;align-items:center;justify-content:flex-start;gap:6px;width:100%;min-height:28px;margin-top:5px;padding:4px 9px 4px 10px;border:1px solid transparent;border-radius:6px;color:var(--st-muted,#777);font-size:12px;font-weight:500;text-align:left}
+.ef-panel .ef-group-add:hover,.ef-panel .ef-group-add:focus-visible{color:#2563eb;background:color-mix(in srgb,#2563eb 5%,var(--st-card));border-color:color-mix(in srgb,#2563eb 22%,var(--st-border))}
+.ef-panel .ef-group-add:focus-visible{outline:2px solid #2563eb55;outline-offset:1px}
+@media(min-width:1151px){
+.st-onepage .ef-panel .ef-body{gap:clamp(12px,1.6vh,22px);padding:14px 16px 16px}
+.st-onepage .ef-panel .ef-group-head{margin-bottom:8px;gap:8px}
+.st-onepage .ef-panel .ef-list{gap:6px}
+.st-onepage .ef-panel .ef-task{padding:var(--ef-row-pad) 10px}
+.st-onepage .ef-panel .ef-steps{margin-top:5px}
+.st-onepage .ef-panel .ef-step-item>span{padding:3px 5px}
+}
+@media(max-width:640px){.ef-panel .ef-body{padding:12px;gap:14px}.ef-panel .ef-task{padding:8px}.ef-panel .ef-task-head{gap:5px}.ef-panel .ef-title{font-size:12px}}
+/* Balance the roadmap columns without changing other strategy panels. */
+@media(min-width:1151px){
+.strategy.st-onepage>.st-middle:has(>.ef-panel){grid-template-columns:minmax(0,1fr) minmax(0,42%)}
+.st-onepage .ef-panel .ef-body{--ef-row-pad:clamp(4px,calc(4px + (100vh - 900px)*.025),10px);gap:clamp(10px,calc(10px + (100vh - 900px)*.035),20px);padding:12px 14px 14px}
+.st-onepage .ef-panel .ef-group-head{margin-bottom:5px}
+.st-onepage .ef-panel .ef-list{gap:5px}
+.st-onepage .ef-panel .ef-task{padding:var(--ef-row-pad) 10px}
+.st-onepage .ef-panel .ef-steps{margin-top:3px}
+.st-onepage .ef-panel .ef-group-add{min-height:24px;margin-top:3px}
+}
+/* Task details: independently scrolling fields, persistent actions. */
+.overlay-content:has(.ef-dialog){overflow:hidden;max-height:calc(100dvh - 30px)}
+.overlay-content:has(.ef-dialog) .overlay-head{flex:none}
+.overlay-content:has(.ef-dialog) .overlay-body{display:flex;flex-direction:column;min-height:0;overflow:hidden;padding:0}
+.ef-dialog{display:flex;flex-direction:column;gap:0;padding:0;min-height:0;overflow:hidden}
+.ef-dialog-scroll{display:grid;gap:16px;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:18px 22px 14px}
+.ef-dialog-footer{flex:none;padding:12px 22px 16px;background:var(--surface,var(--panel,#fff));border-top:1px solid var(--line,#ddd)}
+@media(max-height:800px){.ef-dialog-scroll{gap:10px;padding:12px 22px}.ef-dialog-summary{padding:9px 12px}.ef-field{gap:4px}.ef-field input{height:34px}.ef-fields{gap:9px}.ef-dialog-section{gap:6px}.ef-channel-picker>button{padding:4px 6px}.ef-step-editor{gap:4px}.ef-step-editor input{height:30px}.ef-dialog-footer{padding:10px 22px 12px}}
+@media(max-width:640px){.ef-dialog-scroll{padding-inline:12px}.ef-dialog-footer{padding-inline:12px}.ef-dialog-footer button{padding:8px 9px}}
+
+/* Center task controls against the entire two-line card. */
+.ef-panel .ef-task {
+  display:grid;
+  grid-template-columns:20px minmax(0,1fr) auto auto;
+  grid-template-rows:auto auto;
+  column-gap:7px;
+  row-gap:3px;
+  align-content:center;
+  align-items:center;
+}
+.ef-panel .ef-task > .ef-task-head { display:contents; }
+.ef-panel .ef-task-head > .ef-grip { grid-column:1;grid-row:1 / 3;align-self:center;justify-self:center; }
+.ef-panel .ef-task-head > .ef-title { grid-column:2;grid-row:1;min-width:0; }
+.ef-panel .ef-task-head > .ef-marks { grid-column:3;grid-row:1 / 3;align-self:center;justify-self:end; }
+.ef-panel .ef-task-head > .ef-check { grid-column:4;grid-row:1 / 3;align-self:center;justify-self:end; }
+:is(.strategy.st-onepage > .st-middle > .ef-panel,.ef-panel) .ef-task > .ef-steps {
+  grid-column:2;grid-row:2;margin:0;max-width:100%;width:100%;min-width:0;
+}
+@media(max-width:640px){.ef-panel .ef-task{column-gap:5px}}
+
+/* Final four-phase layout: keep the wider timeline, but reserve a readable execution column. */
+@media(min-width:1151px) and (max-width:1499px){
+.strategy.st-onepage>.st-middle:has(>.ef-panel){grid-template-columns:minmax(0,1fr) minmax(0,44%)}
+}
+@media(min-width:1151px){
+.strategy.st-onepage>.st-middle>.ef-panel .ef-body{padding:8px 12px;gap:6px;--ef-row-pad:3px}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-list{gap:4px}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-task{padding:var(--ef-row-pad) 8px;column-gap:5px;row-gap:2px}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-task>.ef-steps{margin:0;max-width:100%;gap:3px}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-step-item{gap:3px}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-step-item>span{padding:1px 3px}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-group-add{height:18px;min-height:18px;margin-top:2px}
+}
+@media(min-width:1151px) and (max-height:820px){
+.strategy.st-onepage>.st-middle>.ef-panel .ef-body{padding:5px 9px;gap:3px;--ef-row-pad:2px}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-list{gap:3px}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-task{row-gap:1px}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-group-add{height:16px;min-height:16px;margin-top:1px}
+}
+/* Completion uses the same card grid and checkbox footprint. */
+.ef-panel .ef-task.ef-completed{
+  --ef-complete-text:#215637;
+  --ef-complete-border:#a2ceb0;
+  --ef-complete-accent:#298347;
+  --ef-complete-chip:#d9f2e0;
+  background:#edf8f0;
+  border-color:var(--ef-complete-border);
+  border-left-color:var(--ef-complete-accent);
+}
+html[data-theme=dark] .ef-panel .ef-task.ef-completed{
+  --ef-complete-text:#a9ddb7;
+  --ef-complete-border:#3d6950;
+  --ef-complete-accent:#58a874;
+  --ef-complete-chip:#244633;
+  background:#1a3023;
+}
+.ef-panel .ef-completed .ef-task-name{
+  color:var(--ef-complete-text);
+  text-decoration:line-through;
+  text-decoration-thickness:1px;
+}
+.ef-panel .ef-completed .ef-step-item>span{background:var(--ef-complete-chip);color:var(--ef-complete-text)}
+.ef-panel .ef-check[aria-pressed=true]{background:#267241;border-color:#267241;color:#fff}
+.ef-panel .ef-completed.ef-focused{outline-color:var(--ef-complete-accent)}
+
+/* Wing roadmap: keep existing card geometry, show entire step labels at narrow desktop widths. */
+.ef-experiment-ref{color:var(--accent,#2563eb);text-decoration:underline;text-underline-offset:3px;justify-self:start}
+@media(min-width:641px) and (max-width:1450px){.strategy.st-onepage>.st-middle>.ef-panel .ef-task>.ef-steps{flex-wrap:wrap;white-space:normal;overflow:visible;gap:3px}.strategy.st-onepage>.st-middle>.ef-panel .ef-step-item{flex:none;max-width:100%}}
+
+.ef-cadence{display:inline-flex;flex:none;margin-inline-start:6px;padding:1px 5px;border-radius:4px;background:#88888816;color:var(--st-muted);font-size:10px;font-weight:500;white-space:nowrap}
+.strategy.st-onepage .ef-panel .ef-task>.ef-steps{flex-wrap:wrap;white-space:normal;overflow:visible}
+.strategy.st-onepage .ef-panel .ef-step-item,.strategy.st-onepage .ef-panel .ef-step-item>span{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.ef-title .campaign-flame,.ef-title .campaign-lightning{margin-inline-end:4px}
+.ef-complete-status{display:inline-block;margin-inline-start:4px;padding:1px 5px;border:1px solid var(--ef-complete-border);border-radius:4px;background:var(--ef-complete-chip);color:var(--ef-complete-text);font-size:10px;font-weight:600;white-space:nowrap}
+
+/* card-subtitle-single-line: right-side execution card title stays one line and the subtitle never wraps (ellipsis when narrow). */
+.strategy.st-onepage>.st-middle>.ef-panel .ef-task>.ef-steps,
+.strategy.st-onepage .ef-panel .ef-task>.ef-steps{flex-wrap:nowrap;white-space:nowrap;overflow:hidden}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-step-item,
+.strategy.st-onepage .ef-panel .ef-step-item{flex:0 1 auto;min-width:0;max-width:100%;white-space:nowrap;overflow:hidden}
+.strategy.st-onepage>.st-middle>.ef-panel .ef-step-item>span,
+.strategy.st-onepage .ef-panel .ef-step-item>span{display:block;min-width:0;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;overflow-wrap:normal}

@@ -1,0 +1,705 @@
+{
+  "checkedAt": "2026-12-22",
+  "contentPages": [
+    [
+      "Hire Managed Virtual Assistants",
+      "매니지드 가상 비서 채용(홈)",
+      "https://wingassistant.com/"
+    ],
+    [
+      "How Wing Works",
+      "이용 방식",
+      "https://wingassistant.com/how-it-works/"
+    ],
+    [
+      "Service Tiers (Guided / Independent / Strategic)",
+      "서비스 티어 안내",
+      "https://wingassistant.com/advanced-tiers/"
+    ],
+    [
+      "Case Studies",
+      "고객 사례",
+      "https://wingassistant.com/case-studies/"
+    ],
+    [
+      "Reviews",
+      "고객 후기",
+      "https://wingassistant.com/reviews/"
+    ],
+    [
+      "Compare Virtual Assistant Services",
+      "VA 서비스 비교 허브",
+      "https://wingassistant.com/compare/"
+    ],
+    [
+      "Wing Workspace App",
+      "Wing 워크스페이스 앱",
+      "https://wingassistant.com/workspace/"
+    ],
+    [
+      "FAQ",
+      "자주 묻는 질문",
+      "https://wingassistant.com/faq/"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "Athena",
+      "price": "—",
+      "free": [
+        "Executive-assistant matching service for founders and executives; Wing runs a head-to-head comparison page against it.",
+        "창업자·임원 전용 비서 매칭 서비스. Wing이 자사 비교 페이지를 따로 운영할 정도의 직접 경쟁자."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://wingassistant.com/compare/",
+      "note": [
+        "Executive-assistant matching service for founders and executives; Wing runs a head-to-head comparison page against it.",
+        "창업자·임원 전용 비서 매칭 서비스. Wing이 자사 비교 페이지를 따로 운영할 정도의 직접 경쟁자."
+      ]
+    },
+    {
+      "name": "Time Etc",
+      "price": "$390/mo (10 hours)",
+      "free": [
+        "US-based virtual assistant plans sold in hourly bundles with a dedicated assistant.",
+        "시간 단위 번들로 전담 비서를 파는 미국 기반 VA 서비스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.timeetc.com/pricing",
+      "note": [
+        "US-based virtual assistant plans sold in hourly bundles with a dedicated assistant.",
+        "시간 단위 번들로 전담 비서를 파는 미국 기반 VA 서비스."
+      ]
+    },
+    {
+      "name": "Boldly",
+      "price": "$2,600/mo (40-hour plan)",
+      "free": [
+        "Premium subscription staffing with US-based executive assistants and specialists.",
+        "미국 거주 전담 비서·전문가를 월 구독으로 제공하는 프리미엄 구독형 스태핑 회사."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://boldly.com/pricing-plans/",
+      "note": [
+        "Premium subscription staffing with US-based executive assistants and specialists.",
+        "미국 거주 전담 비서·전문가를 월 구독으로 제공하는 프리미엄 구독형 스태핑 회사."
+      ]
+    },
+    {
+      "name": "MyOutDesk",
+      "price": "from $1,988/mo",
+      "free": [
+        "Managed outsourcing of dedicated virtual assistants, strong in real estate; tiered managed plans.",
+        "전담 VA 아웃소싱, 부동산 업종에 강점. 티어형 매니지드 플랜."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.myoutdesk.com/pricing",
+      "note": [
+        "Managed outsourcing of dedicated virtual assistants, strong in real estate; tiered managed plans.",
+        "전담 VA 아웃소싱, 부동산 업종에 강점. 티어형 매니지드 플랜."
+      ]
+    },
+    {
+      "name": "Zirtual",
+      "price": "—",
+      "free": [
+        "US-based dedicated virtual assistants sold in monthly hour plans.",
+        "미국 기반 전담 VA를 월 단위 시간제 플랜으로 판매."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://zirtual.com/",
+      "note": [
+        "US-based dedicated virtual assistants sold in monthly hour plans.",
+        "미국 기반 전담 VA를 월 단위 시간제 플랜으로 판매."
+      ]
+    },
+    {
+      "name": "Prialto",
+      "price": "$1,600/mo (55 hours)",
+      "free": [
+        "Managed virtual assistant 'unit' (55 hours/month) with an engagement manager and team-based backup.",
+        "월 55시간 '유닛'에 전담 매니저와 팀 단위 백업을 붙인 매니지드 VA 서비스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.prialto.com/pricing",
+      "note": [
+        "Managed virtual assistant 'unit' (55 hours/month) with an engagement manager and team-based backup.",
+        "월 55시간 '유닛'에 전담 매니저와 팀 단위 백업을 붙인 매니지드 VA 서비스."
+      ]
+    },
+    {
+      "name": "MyTasker",
+      "price": "—",
+      "free": [
+        "Offshore virtual assistant agency selling monthly task-hour packages.",
+        "월 단위 업무시간 패키지를 파는 오프쇼어 VA 에이전시."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://mytasker.com/",
+      "note": [
+        "Offshore virtual assistant agency selling monthly task-hour packages.",
+        "월 단위 업무시간 패키지를 파는 오프쇼어 VA 에이전시."
+      ]
+    },
+    {
+      "name": "Wishup",
+      "price": "from $1,299/mo (Prime VA)",
+      "free": [
+        "Pre-vetted offshore virtual assistants and bookkeepers with a client management app.",
+        "사전 검증된 오프쇼어 VA·북키퍼를 고객 관리 앱과 함께 제공."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.wishup.co/pricing",
+      "note": [
+        "Pre-vetted offshore virtual assistants and bookkeepers with a client management app.",
+        "사전 검증된 오프쇼어 VA·북키퍼를 고객 관리 앱과 함께 제공."
+      ]
+    },
+    {
+      "name": "Magic (getmagic.com)",
+      "price": "—",
+      "free": [
+        "24/7 virtual assistant and task service that positions itself around delegation on demand.",
+        "24시간 대응을 내세우는 가상 비서·태스크 위임 서비스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://getmagic.com/",
+      "note": [
+        "24/7 virtual assistant and task service that positions itself around delegation on demand.",
+        "24시간 대응을 내세우는 가상 비서·태스크 위임 서비스."
+      ]
+    },
+    {
+      "name": "Delegated (formerly Red Butler)",
+      "price": "$1,200/mo (Lite, 25 hours)",
+      "free": [
+        "US virtual assistant and receptionist plans sold in 25/50/75-hour monthly packages.",
+        "VA와 리셉셔니스트를 25·50·75시간 월 패키지로 판매."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://delegated.com/pricing",
+      "note": [
+        "US virtual assistant and receptionist plans sold in 25/50/75-hour monthly packages.",
+        "VA와 리셉셔니스트를 25·50·75시간 월 패키지로 판매."
+      ]
+    },
+    {
+      "name": "OkayRelax",
+      "price": "$149/mo (Comfort, 10 hours)",
+      "free": [
+        "Low-cost hourly virtual assistant and business plans with annual discounts.",
+        "시간제 저가 VA 플랜, 연 결제 할인 중심."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.okayrelax.com/pricing",
+      "note": [
+        "Low-cost hourly virtual assistant and business plans with annual discounts.",
+        "시간제 저가 VA 플랜, 연 결제 할인 중심."
+      ]
+    },
+    {
+      "name": "BELAY",
+      "price": "—",
+      "free": [
+        "US-based virtual assistant, bookkeeping and web-support staffing for growing businesses.",
+        "미국 기반 VA·부기·웹 지원 인력을 기업에 붙여주는 서비스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://belaysolutions.com/",
+      "note": [
+        "US-based virtual assistant, bookkeeping and web-support staffing for growing businesses.",
+        "미국 기반 VA·부기·웹 지원 인력을 기업에 붙여주는 서비스."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "My Experience with Wing Assistant (Not a Recommendation)",
+        "My Experience with Wing Assistant (Not a Recommendation)"
+      ],
+      "url": "https://www.reddit.com/r/buhaydigital/comments/1vxw38o/my_experience_with_wing_assistant_not_a/",
+      "note": [
+        "A VA describes Wing hiring in bulk, matching her to a role she never applied for, little support and being let go after three months.",
+        "한 VA가 윙의 대량 채용, 지원하지 않은 역할 배정, 부족한 지원, 3개월 만의 해고를 경험담으로 전한다."
+      ]
+    },
+    {
+      "title": [
+        "Wing Assistant and Their Time Management Issues",
+        "Wing Assistant and Their Time Management Issues"
+      ],
+      "url": "https://www.reddit.com/r/buhaydigital/comments/1ixu6n2/wing_assistant_and_their_time_management_issues",
+      "note": [
+        "Applicant says the interviewer no-showed; commenters describe a 14k PHP starting offer rising to about 25k after months.",
+        "지원자가 면접관이 나타나지 않았다고 하며, 댓글에서는 1.4만 페소 시작 급여가 몇 달 뒤 2.5만 페소까지 오른다고 언급한다."
+      ]
+    },
+    {
+      "title": [
+        "Anyone working as VA for Wing Assistant? How's your experience so far? Any Pros/Cons?",
+        "Anyone working as VA for Wing Assistant? How's your experience so far? Any Pros/Cons?"
+      ],
+      "url": "https://www.reddit.com/r/buhaydigital/comments/12i7lkc/anyone_working_as_va_for_wing_assistant_hows_your/",
+      "note": [
+        "VAs say client matching can take days to months and that Wing offers around 30k PHP a month regardless of experience.",
+        "VA들은 고객 매칭에 며칠에서 몇 달이 걸리고, 경력과 무관하게 월 3만 페소 안팎을 제시한다고 말한다."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/company/wingassistant",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/wingassistant",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/wingassistant",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@wingassistant/videos",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Trustpilot",
+      "url": "https://www.trustpilot.com/review/wingassistant.com",
+      "kind": [
+        "Review profile (4.3 / 73 reviews)",
+        "리뷰 프로필 (4.3점 / 73건)"
+      ]
+    },
+    {
+      "name": "Facebook",
+      "url": "https://facebook.com/wingassistant",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Show pricing tiers on the Central pricing page",
+        "Central 가격 페이지에 요금제 공개"
+      ],
+      "body": [
+        "The Central pricing page walks through channels and industries but shows no plan prices; the Wing FAQ says pricing past five users is a custom quote. Buyers comparing AI receptionists cannot self-qualify.",
+        "Central 가격 페이지는 채널과 산업 설명은 길게 하면서 요금제 가격은 보여주지 않고, Wing FAQ도 5인 이상은 별도 견적이라고 안내합니다. 가격을 먼저 보는 구매자는 스스로 판단하기 어렵습니다."
+      ],
+      "hypothesis": [
+        "Showing three named tiers with monthly prices will raise demo request rate without lowering lead quality.",
+        "월 요금이 붙은 3개 요금제를 공개하면 리드 품질을 떨어뜨리지 않으면서 데모 신청률이 오릅니다."
+      ],
+      "test": [
+        "A/B test pricing page visitors 50/50 for four weeks, pricing table versus current page.",
+        "가격 페이지 방문자를 4주간 50대 50으로 나눠 요금표 노출 버전과 현재 페이지를 비교합니다."
+      ],
+      "kpi": [
+        "Demo request rate per pricing page visit",
+        "가격 페이지 방문당 데모 신청률"
+      ],
+      "guardrail": [
+        "Sales-qualified lead rate stays within two points",
+        "영업 적격 리드 비율 2%p 이내 유지"
+      ],
+      "evidence": {
+        "audit": [
+          "pricing",
+          "pricing-opacity"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "value for money"
+        ],
+        "keywords": [
+          "ai receptionist pricing",
+          "ai answering service cost"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Cut signup steps before the first test call",
+        "첫 테스트 콜 전 가입 단계 줄이기"
+      ],
+      "body": [
+        "The posting calls out proven onboarding work that drives higher conversion and lower drop-offs. Today the path runs from signup through business setup and training before a new account hears the agent answer.",
+        "공고는 전환을 높이고 이탈을 낮추는 온보딩 역량을 강조합니다. 지금은 가입 뒤 사업정보 입력과 학습을 거쳐야 AI가 응대하는 소리를 처음 듣습니다."
+      ],
+      "hypothesis": [
+        "Moving one setup question after the first test call will raise first-call activation.",
+        "설정 질문 하나를 첫 테스트 콜 뒤로 옮기면 첫 통화 활성화가 오릅니다."
+      ],
+      "test": [
+        "A/B test new signups 50/50 for three weeks, shorter setup versus current flow.",
+        "신규 가입자를 3주간 50대 50으로 나눠 짧은 설정 흐름과 현재 흐름을 비교합니다."
+      ],
+      "kpi": [
+        "Share of new accounts that place a first test call",
+        "첫 테스트 콜을 거는 신규 계정 비율"
+      ],
+      "guardrail": [
+        "Training failure rate does not rise",
+        "학습 실패율 상승 없음"
+      ],
+      "evidence": {
+        "audit": [
+          "onboarding",
+          "signup-friction"
+        ],
+        "reviewTopics": [
+          "setup time",
+          "ease of use"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": [
+          "ai receptionist setup",
+          "virtual receptionist onboarding"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Make the 94% resolution claim provable",
+        "94% 해결률 주장에 근거 붙이기"
+      ],
+      "body": [
+        "Central's homepage states 94% interactions resolved by AI without escalation and 30+ languages, with no link to method or sample. Big claims without proof read as marketing.",
+        "Central 첫 화면은 94% 상호작용을 AI가 에스컬레이션 없이 해결한다고 말하지만 산정 방식이나 표본 설명이 없습니다. 근거 없는 큰 숫자는 마케팅 문구로 읽힙니다."
+      ],
+      "hypothesis": [
+        "Adding a short method note and a customer proof block next to the stats will lift demo clicks.",
+        "통계 옆에 산정 방식 한 줄과 고객 증거 블록을 붙이면 데모 클릭이 오릅니다."
+      ],
+      "test": [
+        "A/B test homepage visitors for four weeks, proof block versus current stats row.",
+        "홈 방문자를 4주간 나눠 증거 블록 버전과 현재 통계 줄을 비교합니다."
+      ],
+      "kpi": [
+        "Homepage to demo click rate",
+        "홈에서 데모 클릭 전환율"
+      ],
+      "guardrail": [
+        "Bounce rate does not rise",
+        "이탈률 상승 없음"
+      ],
+      "evidence": {
+        "audit": [
+          "trust",
+          "proof"
+        ],
+        "reviewTopics": [
+          "trust",
+          "accuracy of claims"
+        ],
+        "keywords": [
+          "ai receptionist accuracy",
+          "ai answering service reviews"
+        ],
+        "competitors": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Publish an industry page for dental front desks",
+        "치과 프런트 데스크 산업 페이지"
+      ],
+      "body": [
+        "Central now leads its homepage with medical practices and lists prior auth, benefits and referrals. Dental and other appointment-led clinics use the same receptionist work but have no dedicated page.",
+        "Central은 의료기관을 앞세워 사전승인, 보험확인, 소개를 내세웁니다. 예약 중심의 치과 등 다른 클리닉도 같은 리셉셔니스트 일을 하지만 전용 페이지가 없습니다."
+      ],
+      "hypothesis": [
+        "A dental front-desk page with call-booking proof will convert better than the generic page.",
+        "통화 예약 증거를 담은 치과 프런트 데스크 페이지가 범용 페이지보다 전환이 높습니다."
+      ],
+      "test": [
+        "A/B test paid and organic traffic to the dental page versus generic page for four weeks.",
+        "4주간 유료·검색 유입을 치과 페이지와 범용 페이지로 나눠 비교합니다."
+      ],
+      "kpi": [
+        "Demo bookings per visitor on the dental page",
+        "치과 페이지 방문당 데모 예약"
+      ],
+      "guardrail": [
+        "Cost per booking does not rise more than 10%",
+        "예약당 비용 10% 이상 상승 없음"
+      ],
+      "evidence": {
+        "audit": [
+          "industry-pages"
+        ],
+        "reviewTopics": [
+          "dental",
+          "appointment booking"
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "keywords": [
+          "dental answering service",
+          "ai receptionist for dental office"
+        ],
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Put verified review proof on Central pages",
+        "Central 페이지에 검증 리뷰 증거 배치"
+      ],
+      "body": [
+        "Wing's site claims 4.8 stars across 200+ verified reviews on Capterra and G2, but Central pages show no review proof at all.",
+        "Wing 사이트는 Capterra와 G2에서 4.8점, 검증 리뷰 200건 이상이라고 밝히지만 Central 페이지에는 리뷰 증거가 전혀 없습니다."
+      ],
+      "hypothesis": [
+        "A review proof block with source links will lift signup starts from Central pages.",
+        "출처 링크가 있는 리뷰 증거 블록은 Central 페이지의 가입 시작을 늘립니다."
+      ],
+      "test": [
+        "A/B test Central landing visitors 50/50 for three weeks, proof block versus none.",
+        "Central 방문자를 3주간 나눠 리뷰 블록 유무를 비교합니다."
+      ],
+      "kpi": [
+        "Signup start rate from Central pages",
+        "Central 페이지 가입 시작률"
+      ],
+      "guardrail": [
+        "No increase in support questions about reviews",
+        "리뷰 관련 문의 증가 없음"
+      ],
+      "evidence": {
+        "audit": [
+          "social-proof"
+        ],
+        "reviewTopics": [
+          "reviews",
+          "trust"
+        ],
+        "keywords": [
+          "wing assistant reviews",
+          "central ai reviews"
+        ],
+        "competitors": true
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Explain the AI plus human handoff",
+        "AI와 사람 핸드오프 설명하기"
+      ],
+      "body": [
+        "Central says AI handles the repeatable and Wing handles the human, and that anything needing a person is handed over with context. Buyers still worry the bot will trap their callers.",
+        "Central은 반복은 AI가, 사람은 Wing이 맡는다고 말합니다. 그래도 구매자는 봇에 고객 전화가 갇히지 않을까 걱정합니다."
+      ],
+      "hypothesis": [
+        "A short explainer with escalation paths will reduce exit rate on the receptionist page.",
+        "에스컬레이션 경로를 담은 짧은 설명은 리셉셔니스트 페이지 이탈을 줄입니다."
+      ],
+      "test": [
+        "A/B test receptionist page visitors for four weeks, explainer versus current section.",
+        "4주간 리셉셔니스트 페이지 방문자로 설명 섹션 유무를 비교합니다."
+      ],
+      "kpi": [
+        "Exit rate on the receptionist page",
+        "리셉셔니스트 페이지 이탈률"
+      ],
+      "guardrail": [
+        "Demo booking rate does not fall",
+        "데모 예약률 하락 없음"
+      ],
+      "evidence": {
+        "audit": [
+          "messaging"
+        ],
+        "reviewTopics": [
+          "human handoff",
+          "escalation"
+        ],
+        "keywords": [
+          "ai receptionist human handoff",
+          "ai phone answering service"
+        ],
+        "competitors": true
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#5b6b8c",
+      "match": "wing\\s?assistant|trycentral|central ai|\\bwing\\b"
+    },
+    {
+      "id": "receptionist",
+      "name": [
+        "AI receptionist",
+        "AI 리셉셔니스트"
+      ],
+      "color": "#c2703d",
+      "match": "ai receptionist|answering service|virtual receptionist|phone answering|call answering"
+    },
+    {
+      "id": "virtual-assistant",
+      "name": [
+        "Virtual assistant",
+        "버추얼 어시스턴트"
+      ],
+      "color": "#7a5ea8",
+      "match": "virtual assistant|hire a va|admin assistant|executive assistant|outsourcing"
+    },
+    {
+      "id": "healthcare",
+      "name": [
+        "Healthcare front desk",
+        "의료 프런트 데스크"
+      ],
+      "color": "#3f7d8c",
+      "match": "medical receptionist|patient|dental|clinic|prior auth|hipaa|benefits verification"
+    },
+    {
+      "id": "chat-crm",
+      "name": [
+        "Chat and CRM",
+        "챗·CRM"
+      ],
+      "color": "#b8556b",
+      "match": "ai chat|website chat|chatbot|live chat|\\bcrm\\b|lead capture"
+    },
+    {
+      "id": "pricing",
+      "name": [
+        "Pricing and comparison",
+        "가격·비교"
+      ],
+      "color": "#8a7a3c",
+      "match": "pricing|cost|price|how much|vs\\b|alternative|best ai"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#8b8f98",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "receptionist",
+    "virtual-assistant",
+    "healthcare",
+    "chat-crm",
+    "pricing",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing, deposits and refunds",
+      "요금·보증금·환불"
+    ],
+    "support": [
+      "Account manager and support response",
+      "담당 매니저·지원 응대"
+    ],
+    "reliability": [
+      "Assistant quality and reliability",
+      "어시스턴트 품질·신뢰도"
+    ],
+    "onboarding": [
+      "Matching, onboarding and training",
+      "매칭·온보딩·교육"
+    ],
+    "value": [
+      "Value for money and time saved",
+      "비용 대비 가치·시간 절약"
+    ],
+    "trust": [
+      "Bait-and-switch, billing trust, ghosting",
+      "미끼 상술·결제 신뢰·연락 두절"
+    ],
+    "eligibility": [
+      "Role fit and applicant screening",
+      "직무 적합성·지원자 스크리닝"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

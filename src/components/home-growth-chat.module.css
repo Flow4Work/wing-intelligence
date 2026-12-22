@@ -1,0 +1,28 @@
+.panel{height:100%;min-height:0;min-width:0;display:flex;flex-direction:column;overflow:hidden;background:var(--db-card);color:var(--db-text);border:1px solid var(--db-border);border-radius:13px;box-sizing:border-box}
+.header{flex:none;display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--db-border)}
+.avatar{width:32px;height:32px;border-radius:50%;object-fit:contain;flex:none}
+.identity{flex:1;min-width:0}.identity h2{font-size:14px;font-weight:600;line-height:18px;margin:0}.identity span{font-size:11px;color:var(--db-muted);line-height:15px}
+.thread{flex:1 1 0;min-height:0;display:flex;flex-direction:column;gap:12px;padding:16px 14px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--db-border) transparent}
+.thread>*{flex:none}
+.agent,.user{max-width:94%;width:fit-content;padding:10px 14px;border-radius:18px;font-size:12px;font-weight:400;line-height:1.6;overflow-wrap:anywhere;white-space:pre-wrap;box-sizing:border-box}
+.agent{align-self:flex-start;background:#171717;color:#fafafa}
+.greeting{font-weight:400;line-height:1.45;white-space:pre-wrap;border-radius:18px;text-wrap:pretty;word-break:keep-all}
+.user{align-self:flex-end;background:var(--db-track);color:var(--db-text)}
+.choices{display:flex;flex-direction:column;width:100%;margin:8px 0 0;border-top:1px solid rgba(255,255,255,.16);padding-top:4px;white-space:normal}
+.choices button{display:grid;grid-template-columns:24px minmax(0,1fr) 14px;align-items:start;gap:10px;width:100%;padding:7px 4px;text-align:left;background:transparent;color:inherit;border:0;border-radius:8px;box-sizing:border-box;cursor:pointer;font:inherit;transition:background .15s}
+.choices button+button{border-top:1px solid rgba(255,255,255,.12);border-radius:0 0 8px 8px}
+.choiceLetter{display:grid;place-items:center;width:24px;height:24px;border:1px solid rgba(255,255,255,.35);border-radius:50%;font-size:11px;font-weight:650;line-height:1}
+.choiceCopy{min-width:0;font-size:12px;font-weight:600;line-height:1.45;overflow-wrap:anywhere;word-break:normal}
+.choiceCopy small{display:block;margin-top:3px;color:#bcbcbc;font-size:11px;font-weight:400;line-height:1.4}
+.choiceCheck{margin-top:4px}
+.choices button:hover:not(:disabled){background:rgba(255,255,255,.08)}
+.choices button[aria-pressed=true],.choices button[aria-pressed=true]:hover{background:rgba(255,255,255,.12)}
+.choices button[aria-pressed=true] .choiceLetter{color:#171717;background:#fafafa;border-color:#fafafa}
+.choices button:disabled{cursor:wait}.choices button:disabled:not([aria-pressed=true]){opacity:.6}
+.turn{display:flex;flex-direction:column;gap:8px}.failure{font-size:12px;color:var(--db-muted);padding:5px 0}.failure button{font:inherit;color:var(--db-text);border:0;background:none;text-decoration:underline;cursor:pointer}.spin{display:inline-block;vertical-align:middle;animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.composer{display:flex;align-items:center;gap:8px;flex:none;padding:8px 9px 8px 13px;margin:0 12px 12px;border:1px solid var(--db-border);border-radius:24px;background:var(--db-card)}
+.composer input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--db-text);font:inherit;font-size:12px;padding:4px 0}.composer input::placeholder{color:var(--db-muted)}
+.composer:focus-within{border-color:var(--db-muted)}.composer button{background:#171717;color:#fff;border:0;border-radius:50%;display:grid;place-items:center;width:30px;height:30px;flex:none;cursor:pointer}.composer button:disabled{opacity:.35;cursor:default}
+.panel button:focus-visible{outline:2px solid #6595ed;outline-offset:2px}
+@media(max-width:1100px){.panel{height:520px}}
+@media(prefers-reduced-motion:reduce){.choices button{transition:none}.spin{animation:none}}
