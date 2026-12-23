@@ -35,7 +35,7 @@ const menuIcons=[LayoutDashboard,Globe2,CalendarDays];
 function Brand(){
  const brand='Wing';
  const long=brand.length>13;
- return <div className="brand workspace-brand"><img src="/brand/agent-mochi.webp" alt="" width={28} height={28} className="workspace-brand-character" aria-hidden="true"/><div className="workspace-brand-copy"><div className="workspace-brand-name"><strong>{long?brand:brand+' Agent'}</strong></div><div className="workspace-brand-description">{long?"Agent · Leo's Portfolio":"Leo's Portfolio"}</div></div></div>;
+ return <div className="brand workspace-brand"><img src="/brand/agent-mochi.webp" alt="" width={28} height={28} className="workspace-brand-character" aria-hidden="true"/><div className="workspace-brand-copy"><div className="workspace-brand-name"><strong>{long?brand:brand+' Agent'}</strong></div><div className="workspace-brand-description">Wing product plan</div></div></div>;
 }
 function Login({lang,setLang,token,onSuccess}:{lang:Lang;setLang:(l:Lang)=>void;token?:string;onSuccess:()=>void}){
  const [name,setName]=useState(''),[code,setCode]=useState(''),[error,setError]=useState(''),[working,setWorking]=useState(false),[local,setLocal]=useState(false);
