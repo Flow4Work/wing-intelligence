@@ -1,5 +1,6 @@
 import { cookies, headers } from 'next/headers';
 import { cookieName } from './session';
+import type { Actor } from './types';
 import { getActor, getDefaultActor, getWorkspace, isLocalHost, isPublicDemo } from './store';
 
 async function readInitialWorkspace() {
@@ -10,7 +11,10 @@ async function readInitialWorkspace() {
  const host=(await headers()).get('host')||'';
  const loopback=/^(localhost|127\.0\.0\.1|\[::1\])(?::\d+)?$/i.exec(host)?.[1]?.toLowerCase();
  const role=loopback&&isLocalHost(loopback)?'Owner':isPublicDemo()?'Viewer':null;
- const fallback=role&&getDefaultActor(role);
+ /* Public portfolio: always render the first document for the read-only viewer, even before any API request has
+    created the Viewer member (a fresh serverless instance has none). Only the role is read; no session, no write. */
+ const PUBLIC_VIEWER:Actor={id:'public-viewer',name:'Portfolio viewer',role:'Viewer'};
+ const fallback=role&&(getDefaultActor(role)||(role==='Viewer'?PUBLIC_VIEWER:undefined));
  if(!role)return {initialError:'signInRequired'};
  return fallback?{initialWorkspace:getWorkspace(fallback),needsSession:true}:undefined;
 }

@@ -3,7 +3,7 @@ const config = {
   ...(process.env.INTEL_TSCONFIG ? { typescript: { tsconfigPath: process.env.INTEL_TSCONFIG } } : {}),
   devIndicators: false,
   /* Ship the SQLite snapshot next to the serverless functions so the demo workspace is never empty. */
-  outputFileTracingIncludes: { '/api/**': ['./seed/workspace.sqlite'] },
+  outputFileTracingIncludes: { '/**': ['./seed/workspace.sqlite'] },
   outputFileTracingExcludes: { '/**': ['.env*', 'data/**', 'scripts/**', '**/*.bak'] },
   productionBrowserSourceMaps: false,
   poweredByHeader: false,
